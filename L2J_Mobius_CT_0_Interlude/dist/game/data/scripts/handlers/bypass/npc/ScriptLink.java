@@ -50,6 +50,7 @@ public class ScriptLink implements IBypassHandler
 	private static final String[] COMMANDS =
 	{
 		"Script"
+		"Quest"
 	};
 	
 	@Override
