@@ -1703,7 +1703,7 @@
 		<!-- Level 7 - SubLevel 3020 (+ 8.6% Hex): Throws a spear to inflict the vicinity of the enemy with 39060 power. Stun is inflicted for 9 seconds. Requires a spear weapon. Ignores Overheat, Critical and Shield Defense. Cancels target. -->
 		<icon>icon.skll10321</icon>
 		<operateType>A2</operateType>
-		<targetType>SELF</targetType>
+		<targetType>ENEMY</targetType>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>9</abnormalTime>
 		<abnormalType>STUN</abnormalType>

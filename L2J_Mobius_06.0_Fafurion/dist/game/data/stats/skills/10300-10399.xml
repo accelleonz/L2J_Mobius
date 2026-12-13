@@ -2052,7 +2052,7 @@
 		<!-- Level 9 - SubLevel 3020 (Hex +8.6%): Throws a spear to inflict damage on the target and nearby enemies with 43968 Power added to P. Atk. Stun is inflicted for 9 sec.. Requires a spear weapon. Over-hit. Critical. Ignores Shield Defense. Cancels target. -->
 		<icon>icon.skll10321</icon>
 		<operateType>A2</operateType>
-		<targetType>SELF</targetType>
+		<targetType>ENEMY</targetType>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>9</abnormalTime>
 		<abnormalType>STUN</abnormalType>
