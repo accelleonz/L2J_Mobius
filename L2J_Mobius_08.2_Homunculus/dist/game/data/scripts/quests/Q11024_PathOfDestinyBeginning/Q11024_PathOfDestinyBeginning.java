@@ -111,7 +111,7 @@ public class Q11024_PathOfDestinyBeginning extends Quest
 			}
 			case "34505-03.html":
 			{
-				if (!qs.isCreated() || (player.getLevel() < 20))
+				if (!qs.isCreated())
 				{
 					break;
 				}

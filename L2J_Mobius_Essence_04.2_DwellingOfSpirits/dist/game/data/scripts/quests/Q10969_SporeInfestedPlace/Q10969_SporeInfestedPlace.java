@@ -103,7 +103,7 @@ public class Q10969_SporeInfestedPlace extends Quest
 			}
 			case "30120-03.htm":
 			{
-				if (!qs.isCreated() || (player.getLevel() < 45))
+				if (!qs.isCreated() || (player.getLevel() < MIN_LEVEL))
 				{
 					break;
 				}

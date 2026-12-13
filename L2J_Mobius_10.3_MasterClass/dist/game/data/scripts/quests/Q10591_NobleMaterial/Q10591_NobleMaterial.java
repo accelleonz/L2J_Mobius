@@ -152,7 +152,7 @@ public class Q10591_NobleMaterial extends Quest
 			}
 			case "34513-03.htm":
 			{
-				if (!qs.isCreated() || (player.getLevel() < MIN_LEVEL))
+				if (!qs.isCreated() || (player.getLevel() < 99))
 				{
 					break;
 				}

@@ -72,7 +72,7 @@ public class Q00148_PathtoBecominganExaltedMercenary extends Quest
 		String htmltext = null;
 		if (event.equalsIgnoreCase("exalted-00b.htm"))
 		{
-			if (qs.isCreated() && (player.getLevel() >= 40) && !hasQuestItems(player, ELITE_CERTIFICATE))
+			if (qs.isCreated() && !hasQuestItems(player, ELITE_CERTIFICATE))
 			{
 				giveItems(player, ELITE_CERTIFICATE, 1);
 				htmltext = event;

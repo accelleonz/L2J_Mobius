@@ -114,7 +114,7 @@ public class Q10589_WhereFatesIntersect extends Quest
 			}
 			case "34505-03.htm":
 			{
-				if (!qs.isCreated() || (player.getLevel() < 95))
+				if (!qs.isCreated())
 				{
 					break;
 				}

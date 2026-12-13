@@ -176,7 +176,7 @@ public class Q11027_PathOfDestinyOvercome extends Quest
 			}
 			case "34505-04.htm":
 			{
-				if (!qs.isCreated() || (player.getLevel() < LEVEL_85))
+				if (!qs.isCreated() || (player.getLevel() < LEVEL_76))
 				{
 					break;
 				}

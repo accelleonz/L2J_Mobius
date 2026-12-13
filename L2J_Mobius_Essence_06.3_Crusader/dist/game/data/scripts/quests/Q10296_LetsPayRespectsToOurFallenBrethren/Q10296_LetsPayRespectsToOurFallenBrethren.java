@@ -111,7 +111,7 @@ public class Q10296_LetsPayRespectsToOurFallenBrethren extends Quest
 			}
 			case "30857-03.htm":
 			{
-				if (!qs.isCreated() || (player.getLevel() < 58))
+				if (!qs.isCreated() || (player.getLevel() < MIN_LEVEL))
 				{
 					break;
 				}

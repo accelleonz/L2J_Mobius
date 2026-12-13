@@ -212,7 +212,7 @@ public class Q10873_ExaltedReachingAnotherLevel extends Quest
 			case "33907-03.htm":
 			case "33907-04.htm":
 			{
-				if (!qs.isCreated() || (player.getLevel() < MIN_COMPLETE_LEVEL))
+				if (!qs.isCreated() || (player.getLevel() < MIN_LEVEL))
 				{
 					break;
 				}
