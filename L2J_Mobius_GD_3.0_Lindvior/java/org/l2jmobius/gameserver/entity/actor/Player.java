@@ -242,7 +242,6 @@ import org.l2jmobius.gameserver.mechanics.effects.EffectType;
 import org.l2jmobius.gameserver.mechanics.events.EventDispatcher;
 import org.l2jmobius.gameserver.mechanics.events.EventType;
 import org.l2jmobius.gameserver.mechanics.events.holders.actor.player.OnPlayableExpChanged;
-import org.l2jmobius.gameserver.mechanics.events.holders.actor.player.OnPlayerAbilityPointsChanged;
 import org.l2jmobius.gameserver.mechanics.events.holders.actor.player.OnPlayerFameChanged;
 import org.l2jmobius.gameserver.mechanics.events.holders.actor.player.OnPlayerItemEquip;
 import org.l2jmobius.gameserver.mechanics.events.holders.actor.player.OnPlayerLogin;
@@ -16483,11 +16482,6 @@ public class Player extends Playable
 	 */
 	public void setAbilityPointsUsed(int points)
 	{
-		if (EventDispatcher.getInstance().hasListener(EventType.ON_PLAYER_ABILITY_POINTS_CHANGED, this))
-		{
-			EventDispatcher.getInstance().notifyEventAsync(new OnPlayerAbilityPointsChanged(this, getAbilityPointsUsed(), points), this);
-		}
-		
 		getVariables().set(isDualClassActive() ? PlayerVariables.ABILITY_POINTS_USED_DUAL_CLASS : PlayerVariables.ABILITY_POINTS_USED_MAIN_CLASS, points);
 	}
 	

@@ -59,7 +59,6 @@ import org.l2jmobius.gameserver.mechanics.events.holders.actor.npc.OnNpcSpawn;
 import org.l2jmobius.gameserver.mechanics.events.holders.actor.npc.OnNpcTeleport;
 import org.l2jmobius.gameserver.mechanics.events.holders.actor.npc.OnNpcTeleportRequest;
 import org.l2jmobius.gameserver.mechanics.events.holders.actor.player.OnPlayableExpChanged;
-import org.l2jmobius.gameserver.mechanics.events.holders.actor.player.OnPlayerAbilityPointsChanged;
 import org.l2jmobius.gameserver.mechanics.events.holders.actor.player.OnPlayerAugment;
 import org.l2jmobius.gameserver.mechanics.events.holders.actor.player.OnPlayerBypass;
 import org.l2jmobius.gameserver.mechanics.events.holders.actor.player.OnPlayerCallToChangeClass;
@@ -229,7 +228,6 @@ public enum EventType
 	ON_PLAYER_BYPASS(OnPlayerBypass.class, void.class, TerminateReturn.class),
 	ON_PLAYER_CALL_TO_CHANGE_CLASS(OnPlayerCallToChangeClass.class, void.class),
 	ON_PLAYER_CHAT(OnPlayerChat.class, void.class, ChatFilterReturn.class),
-	ON_PLAYER_ABILITY_POINTS_CHANGED(OnPlayerAbilityPointsChanged.class, void.class),
 	
 	// Clan events
 	ON_PLAYER_CLAN_CREATE(OnPlayerClanCreate.class, void.class),

@@ -213,7 +213,7 @@ public class RequestAcquireAbilityList extends ClientPacket
 			}
 			
 			// Case 3 Learning a skill without having enough points
-			if ((abilityPoints - abilityPointsUsed) < points)
+			if ((player.getAbilityPoints() - player.getAbilityPointsUsed()) < points)
 			{
 				PacketLogger.warning(player + " is trying to learn ability without ability points!");
 				player.sendPacket(ActionFailed.STATIC_PACKET);
@@ -223,7 +223,7 @@ public class RequestAcquireAbilityList extends ClientPacket
 			
 			pointsSpent[learn.getTreeId() - 1] += points;
 			player.addSkill(skill, true);
-			player.setAbilityPointsUsed(abilityPointsUsed + points);
+			player.setAbilityPointsUsed(player.getAbilityPointsUsed() + points);
 		}
 		
 		player.sendPacket(new ExAcquireAPSkillList(player));

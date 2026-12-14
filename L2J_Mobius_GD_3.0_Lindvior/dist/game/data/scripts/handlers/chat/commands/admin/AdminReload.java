@@ -33,7 +33,6 @@ import org.l2jmobius.gameserver.cache.HtmCache;
 import org.l2jmobius.gameserver.config.ConfigLoader;
 import org.l2jmobius.gameserver.config.ServerConfig;
 import org.l2jmobius.gameserver.data.sql.CrestTable;
-import org.l2jmobius.gameserver.data.xml.AbilityPointsData;
 import org.l2jmobius.gameserver.data.xml.ActionData;
 import org.l2jmobius.gameserver.data.xml.AdminData;
 import org.l2jmobius.gameserver.data.xml.AppearanceItemData;
@@ -162,12 +161,6 @@ public class AdminReload implements IAdminCommandHandler
 			final String type = st.nextToken();
 			switch (type.toLowerCase())
 			{
-				case "ability":
-				{
-					AbilityPointsData.getInstance().load();
-					AdminData.getInstance().broadcastMessageToGMs(activeChar.getName() + ": Reloaded ability points data.");
-					break;
-				}
 				case "access":
 				{
 					AdminData.getInstance().load();
@@ -639,7 +632,6 @@ public class AdminReload implements IAdminCommandHandler
 	
 	// @formatter:off
 	private static final List<String[]> RELOAD_COMMANDS = Arrays.asList(
-		new String[]{"Ability", "admin_reload ability"},
 		new String[]{"Access", "admin_reload access"},
 		new String[]{"Action", "admin_reload action"},
 		new String[]{"Appearance", "admin_reload appearance"},

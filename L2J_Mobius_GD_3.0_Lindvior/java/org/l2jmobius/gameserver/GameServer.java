@@ -58,7 +58,6 @@ import org.l2jmobius.gameserver.data.sql.OfflinePlayTable;
 import org.l2jmobius.gameserver.data.sql.OfflineTraderTable;
 import org.l2jmobius.gameserver.data.sql.PlayerInfoTable;
 import org.l2jmobius.gameserver.data.sql.SummonInfoTable;
-import org.l2jmobius.gameserver.data.xml.AbilityPointsData;
 import org.l2jmobius.gameserver.data.xml.ActionData;
 import org.l2jmobius.gameserver.data.xml.AdminData;
 import org.l2jmobius.gameserver.data.xml.AirShipData;
@@ -267,7 +266,6 @@ public class GameServer
 		DynamicExpRateData.getInstance();
 		SecondaryAuthData.getInstance();
 		PinSecurityManager.getInstance();
-		AbilityPointsData.getInstance();
 		SayuneData.getInstance();
 		ClanRewardData.getInstance();
 		
