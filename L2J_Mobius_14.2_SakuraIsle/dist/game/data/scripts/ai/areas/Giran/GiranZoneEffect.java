@@ -31,6 +31,7 @@ import org.l2jmobius.gameserver.mechanics.events.ListenerRegisterType;
 import org.l2jmobius.gameserver.mechanics.events.annotations.RegisterEvent;
 import org.l2jmobius.gameserver.mechanics.events.annotations.RegisterType;
 import org.l2jmobius.gameserver.mechanics.events.holders.OnDayNightChange;
+import org.l2jmobius.gameserver.mechanics.events.holders.actor.creature.OnCreatureTeleported;
 import org.l2jmobius.gameserver.mechanics.script.Script;
 import org.l2jmobius.gameserver.network.serverpackets.ExChangeClientEffectInfo;
 import org.l2jmobius.gameserver.taskmanagers.GameTimeTaskManager;
@@ -70,7 +71,26 @@ public class GiranZoneEffect extends Script
 	@Override
 	public void onEnterZone(Creature creature, ZoneType zone)
 	{
-		sendEffect(creature);
+		// Teleports send it once the loading screen ends.
+		if (!creature.isTeleporting())
+		{
+			sendEffect(creature);
+		}
+	}
+	
+	/**
+	 * Re-sends the visual effect when a player finishes a teleport inside the Giran zone.
+	 * @param event The {@code OnCreatureTeleported} event containing the teleported creature.
+	 */
+	@RegisterEvent(EventType.ON_CREATURE_TELEPORTED)
+	@RegisterType(ListenerRegisterType.GLOBAL_PLAYERS)
+	public void onCreatureTeleported(OnCreatureTeleported event)
+	{
+		final Creature creature = event.getCreature();
+		if (GIRAN_ZONE.isCharacterInZone(creature))
+		{
+			sendEffect(creature);
+		}
 	}
 	
 	/**
