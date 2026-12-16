@@ -122,16 +122,6 @@ public class Q00174_SupplyCheck extends Quest
 								htmltext = "zerstorer_morsell_q0174_07.html";
 								break;
 							}
-							case 4:
-							{
-								if (hasQuestItems(player, GROCERY_STORE_MANIFEST))
-								{
-									takeItems(player, GROCERY_STORE_MANIFEST, -1);
-									qs.setCond(5, true);
-									htmltext = "zerstorer_morsell_q0174_08.html";
-								}
-								break;
-							}
 							case 5:
 							{
 								htmltext = "zerstorer_morsell_q0174_09.html";
@@ -153,8 +143,11 @@ public class Q00174_SupplyCheck extends Quest
 								htmltext = "zerstorer_morsell_q0174_11.html";
 								break;
 							}
+							// Retail: Nika's manifest already completes the check.
+							case 4:
 							case 8:
 							{
+								takeItems(player, GROCERY_STORE_MANIFEST, -1);
 								for (int itemId : REWARD)
 								{
 									giveItems(player, itemId, 1);
