@@ -72,15 +72,20 @@ public class MagicLampManager
 		int count = 0;
 		while (count == 0) // There should be at least one Magic Lamp reward.
 		{
+			double chance = Rnd.get(100d); // One roll for all lamps, their chances add up to 100.
 			for (MagicLampDataHolder lamp : REWARDS)
 			{
 				final int playerLevel = player.getLevel();
-				if ((lamp.getFromLevel() <= playerLevel) && (playerLevel <= lamp.getToLevel()) && (Rnd.get(100d) < lamp.getChance()))
+				if ((lamp.getFromLevel() <= playerLevel) && (playerLevel <= lamp.getToLevel()))
 				{
-					rewards.computeIfAbsent(lamp.getType(), _ -> new MagicLampHolder(lamp)).inc();
-					if (++count >= REWARD_COUNT)
+					chance -= lamp.getChance();
+					if (chance < 0)
 					{
-						break;
+						rewards.computeIfAbsent(lamp.getType(), _ -> new MagicLampHolder(lamp)).inc();
+						if (++count >= REWARD_COUNT)
+						{
+							break;
+						}
 					}
 				}
 			}
