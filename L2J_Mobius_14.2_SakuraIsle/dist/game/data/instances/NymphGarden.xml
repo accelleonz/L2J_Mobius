@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <instance id="354" maxWorlds="200" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/instance.xsd">
-	<time duration="5" empty="1" />
+	<time empty="2" /> <!-- The event script closes the garden after one minute. -->
 	<locations>
 		<enter type="FIXED">
 			<location x="-78063" y="182452" z="-13186" heading="16384" />
