@@ -4,108 +4,213 @@
 		<npc>34212</npc> <!-- Black -->
 	</npcs>
 	<item>
-		<ingredient id="35033" count="1" /> <!-- Bloody Eternal Helmet -->
+		<ingredient id="35033" count="1" /> <!-- Bloody Eternal Helmet (Reinforced heavy armor) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="300000000" /> <!-- Adena -->
-		<production id="35002" count="1" /> <!-- Dark Eternal Helmet -->
+		<ingredient id="57" count="600000000" /> <!-- Adena -->
+		<production id="35002" count="1" /> <!-- Dark Eternal Helmet (Reinforced heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="35034" count="1" /> <!-- Bloody Eternal Breastplate -->
+		<ingredient id="35034" count="1" /> <!-- Bloody Eternal Breastplate (Reinforced heavy armor) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="810000000" /> <!-- Adena -->
-		<production id="35003" count="1" /> <!-- Dark Eternal Breastplate -->
+		<ingredient id="57" count="1620000000" /> <!-- Adena -->
+		<production id="35003" count="1" /> <!-- Dark Eternal Breastplate (Reinforced heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="35035" count="1" /> <!-- Bloody Eternal Gaiters -->
+		<ingredient id="35035" count="1" /> <!-- Bloody Eternal Gaiters (Reinforced heavy armor) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="660000000" /> <!-- Adena -->
-		<production id="35004" count="1" /> <!-- Dark Eternal Gaiters -->
+		<ingredient id="57" count="1320000000" /> <!-- Adena -->
+		<production id="35004" count="1" /> <!-- Dark Eternal Gaiters (Reinforced heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="35036" count="1" /> <!-- Bloody Eternal Gauntlets -->
+		<ingredient id="35036" count="1" /> <!-- Bloody Eternal Gauntlets (Reinforced heavy armor) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="180000000" /> <!-- Adena -->
-		<production id="35005" count="1" /> <!-- Dark Eternal Gauntlets -->
+		<ingredient id="57" count="360000000" /> <!-- Adena -->
+		<production id="35005" count="1" /> <!-- Dark Eternal Gauntlets (Reinforced heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="35037" count="1" /> <!-- Bloody Eternal Boots -->
+		<ingredient id="35037" count="1" /> <!-- Bloody Eternal Boots (Reinforced heavy armor) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="180000000" /> <!-- Adena -->
-		<production id="35006" count="1" /> <!-- Dark Eternal Boots -->
+		<ingredient id="57" count="360000000" /> <!-- Adena -->
+		<production id="35006" count="1" /> <!-- Dark Eternal Boots (Reinforced heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="35053" count="1" /> <!-- Bloody Eternal Leather Helmet -->
+		<ingredient id="35043" count="1" /> <!-- Bloody Eternal Circlet (Reinforced robe) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="300000000" /> <!-- Adena -->
-		<production id="35023" count="1" /> <!-- Dark Eternal Leather Helmet -->
+		<ingredient id="57" count="600000000" /> <!-- Adena -->
+		<production id="35013" count="1" /> <!-- Dark Eternal Circlet (Reinforced robe) -->
 	</item>
 	<item>
-		<ingredient id="35054" count="1" /> <!-- Bloody Eternal Leather Armor -->
+		<ingredient id="35044" count="1" /> <!-- Bloody Eternal Tunic (Reinforced robe) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="810000000" /> <!-- Adena -->
-		<production id="35024" count="1" /> <!-- Dark Eternal Leather Armor -->
+		<ingredient id="57" count="1620000000" /> <!-- Adena -->
+		<production id="35014" count="1" /> <!-- Dark Eternal Tunic (Reinforced robe) -->
 	</item>
 	<item>
-		<ingredient id="35055" count="1" /> <!-- Bloody Eternal Leather Leggings -->
+		<ingredient id="35045" count="1" /> <!-- Bloody Eternal Stockings (Reinforced robe) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="660000000" /> <!-- Adena -->
-		<production id="35025" count="1" /> <!-- Dark Eternal Leather Leggings -->
+		<ingredient id="57" count="1320000000" /> <!-- Adena -->
+		<production id="35015" count="1" /> <!-- Dark Eternal Stockings (Reinforced robe) -->
 	</item>
 	<item>
-		<ingredient id="35056" count="1" /> <!-- Bloody Eternal Leather Gloves -->
+		<ingredient id="35046" count="1" /> <!-- Bloody Eternal Gloves (Reinforced robe) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="180000000" /> <!-- Adena -->
-		<production id="35026" count="1" /> <!-- Dark Eternal Leather Gloves -->
+		<ingredient id="57" count="360000000" /> <!-- Adena -->
+		<production id="35016" count="1" /> <!-- Dark Eternal Gloves (Reinforced robe) -->
 	</item>
 	<item>
-		<ingredient id="35057" count="1" /> <!-- Bloody Eternal Leather Boots -->
+		<ingredient id="35047" count="1" /> <!-- Bloody Eternal Shoes (Reinforced robe) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="180000000" /> <!-- Adena -->
-		<production id="35027" count="1" /> <!-- Dark Eternal Leather Boots -->
+		<ingredient id="57" count="360000000" /> <!-- Adena -->
+		<production id="35017" count="1" /> <!-- Dark Eternal Shoes (Reinforced robe) -->
 	</item>
 	<item>
-		<ingredient id="35043" count="1" /> <!-- Bloody Eternal Circlet -->
+		<ingredient id="35053" count="1" /> <!-- Bloody Eternal Leather Helmet (Reinforced light armor) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="300000000" /> <!-- Adena -->
-		<production id="35013" count="1" /> <!-- Dark Eternal Circlet -->
+		<ingredient id="57" count="600000000" /> <!-- Adena -->
+		<production id="35023" count="1" /> <!-- Dark Eternal Leather Helmet (Reinforced light armor) -->
 	</item>
 	<item>
-		<ingredient id="35044" count="1" /> <!-- Bloody Eternal Tunic -->
+		<ingredient id="35054" count="1" /> <!-- Bloody Eternal Leather Armor (Reinforced light armor) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="810000000" /> <!-- Adena -->
-		<production id="35014" count="1" /> <!-- Dark Eternal Tunic -->
+		<ingredient id="57" count="1620000000" /> <!-- Adena -->
+		<production id="35024" count="1" /> <!-- Dark Eternal Leather Armor (Reinforced light armor) -->
 	</item>
 	<item>
-		<ingredient id="35045" count="1" /> <!-- Bloody Eternal Stockings -->
+		<ingredient id="35055" count="1" /> <!-- Bloody Eternal Leather Leggings (Reinforced light armor) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="660000000" /> <!-- Adena -->
-		<production id="35015" count="1" /> <!-- Dark Eternal Stockings -->
+		<ingredient id="57" count="1320000000" /> <!-- Adena -->
+		<production id="35025" count="1" /> <!-- Dark Eternal Leather Leggings (Reinforced light armor) -->
 	</item>
 	<item>
-		<ingredient id="35046" count="1" /> <!-- Bloody Eternal Gloves -->
+		<ingredient id="35056" count="1" /> <!-- Bloody Eternal Leather Gloves (Reinforced light armor) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="180000000" /> <!-- Adena -->
-		<production id="35016" count="1" /> <!-- Dark Eternal Gloves -->
+		<ingredient id="57" count="360000000" /> <!-- Adena -->
+		<production id="35026" count="1" /> <!-- Dark Eternal Leather Gloves (Reinforced light armor) -->
 	</item>
 	<item>
-		<ingredient id="35047" count="1" /> <!-- Bloody Eternal Shoes -->
+		<ingredient id="35057" count="1" /> <!-- Bloody Eternal Leather Boots (Reinforced light armor) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="180000000" /> <!-- Adena -->
-		<production id="35017" count="1" /> <!-- Dark Eternal Shoes -->
+		<ingredient id="57" count="360000000" /> <!-- Adena -->
+		<production id="35027" count="1" /> <!-- Dark Eternal Leather Boots (Reinforced light armor) -->
+	</item>
+	<item>
+		<ingredient id="35079" count="1" /> <!-- Bloody Eternal Helmet (Heavy armor) -->
+		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
+		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
+		<ingredient id="57" count="600000000" /> <!-- Adena -->
+		<production id="35063" count="1" /> <!-- Dark Eternal Helmet (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="35080" count="1" /> <!-- Bloody Eternal Breastplate (Heavy armor) -->
+		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
+		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
+		<ingredient id="57" count="1620000000" /> <!-- Adena -->
+		<production id="35064" count="1" /> <!-- Dark Eternal Breastplate (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="35081" count="1" /> <!-- Bloody Eternal Gaiters (Heavy armor) -->
+		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
+		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
+		<ingredient id="57" count="1320000000" /> <!-- Adena -->
+		<production id="35065" count="1" /> <!-- Dark Eternal Gaiters (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="35082" count="1" /> <!-- Bloody Eternal Gauntlets (Heavy armor) -->
+		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
+		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
+		<ingredient id="57" count="360000000" /> <!-- Adena -->
+		<production id="35066" count="1" /> <!-- Dark Eternal Gauntlets (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="35083" count="1" /> <!-- Bloody Eternal Boots (Heavy armor) -->
+		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
+		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
+		<ingredient id="57" count="360000000" /> <!-- Adena -->
+		<production id="35067" count="1" /> <!-- Dark Eternal Boots (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="35085" count="1" /> <!-- Bloody Eternal Leather Helmet (Light armor) -->
+		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
+		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
+		<ingredient id="57" count="600000000" /> <!-- Adena -->
+		<production id="35069" count="1" /> <!-- Dark Eternal Leather Helmet (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="35086" count="1" /> <!-- Bloody Eternal Leather Armor (Light armor) -->
+		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
+		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
+		<ingredient id="57" count="1620000000" /> <!-- Adena -->
+		<production id="35070" count="1" /> <!-- Dark Eternal Leather Armor (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="35087" count="1" /> <!-- Bloody Eternal Leather Leggings (Light armor) -->
+		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
+		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
+		<ingredient id="57" count="1320000000" /> <!-- Adena -->
+		<production id="35071" count="1" /> <!-- Dark Eternal Leather Leggings (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="35088" count="1" /> <!-- Bloody Eternal Leather Gloves (Light armor) -->
+		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
+		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
+		<ingredient id="57" count="360000000" /> <!-- Adena -->
+		<production id="35072" count="1" /> <!-- Dark Eternal Leather Gloves (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="35089" count="1" /> <!-- Bloody Eternal Leather Boots (Light armor) -->
+		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
+		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
+		<ingredient id="57" count="360000000" /> <!-- Adena -->
+		<production id="35073" count="1" /> <!-- Dark Eternal Leather Boots (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="35090" count="1" /> <!-- Bloody Eternal Circlet (Robe) -->
+		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
+		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
+		<ingredient id="57" count="600000000" /> <!-- Adena -->
+		<production id="35074" count="1" /> <!-- Dark Eternal Circlet (Robe) -->
+	</item>
+	<item>
+		<ingredient id="35091" count="1" /> <!-- Bloody Eternal Tunic (Robe) -->
+		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
+		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
+		<ingredient id="57" count="1620000000" /> <!-- Adena -->
+		<production id="35075" count="1" /> <!-- Dark Eternal Tunic (Robe) -->
+	</item>
+	<item>
+		<ingredient id="35092" count="1" /> <!-- Bloody Eternal Stockings (Robe) -->
+		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
+		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
+		<ingredient id="57" count="1320000000" /> <!-- Adena -->
+		<production id="35076" count="1" /> <!-- Dark Eternal Stockings (Robe) -->
+	</item>
+	<item>
+		<ingredient id="35093" count="1" /> <!-- Bloody Eternal Gloves (Robe) -->
+		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
+		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
+		<ingredient id="57" count="360000000" /> <!-- Adena -->
+		<production id="35077" count="1" /> <!-- Dark Eternal Gloves (Robe) -->
+	</item>
+	<item>
+		<ingredient id="35094" count="1" /> <!-- Bloody Eternal Shoes (Robe) -->
+		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
+		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
+		<ingredient id="57" count="360000000" /> <!-- Adena -->
+		<production id="35078" count="1" /> <!-- Dark Eternal Shoes (Robe) -->
 	</item>
 </list>

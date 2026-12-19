@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list maintainEnchantment="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<npcs>
+		<npc>34213</npc> <!-- Pink -->
+	</npcs>
+	<item>
+		<ingredient id="60439" count="1" /> <!-- Augmenting Stone: Brooch -->
+		<ingredient id="57" count="50000000" /> <!-- Adena -->
+		<production id="83737" count="1" /> <!-- Augmenting Stone Exchange Coupon -->
+	</item>
+	<item>
+		<ingredient id="82393" count="1" /> <!-- Augmenting Stone: Circlet -->
+		<ingredient id="57" count="50000000" /> <!-- Adena -->
+		<production id="83737" count="1" /> <!-- Augmenting Stone Exchange Coupon -->
+	</item>
+	<item>
+		<ingredient id="82394" count="1" /> <!-- Augmenting Stone: Accessory -->
+		<ingredient id="57" count="50000000" /> <!-- Adena -->
+		<production id="83737" count="1" /> <!-- Augmenting Stone Exchange Coupon -->
+	</item>
+	<item>
+		<ingredient id="82395" count="1" /> <!-- Augmenting Stone: Shirt -->
+		<ingredient id="57" count="50000000" /> <!-- Adena -->
+		<production id="83737" count="1" /> <!-- Augmenting Stone Exchange Coupon -->
+	</item>
+	<item>
+		<ingredient id="82396" count="1" /> <!-- Augmenting Stone: Kaliel's Bracelet -->
+		<ingredient id="57" count="50000000" /> <!-- Adena -->
+		<production id="83737" count="1" /> <!-- Augmenting Stone Exchange Coupon -->
+	</item>
+	<item>
+		<ingredient id="82397" count="1" /> <!-- Augmenting Stone: Superior Seed Bracelet -->
+		<ingredient id="57" count="50000000" /> <!-- Adena -->
+		<production id="83737" count="1" /> <!-- Augmenting Stone Exchange Coupon -->
+	</item>
+	<item>
+		<ingredient id="82398" count="1" /> <!-- Augmenting Stone: Artifact Book -->
+		<ingredient id="57" count="50000000" /> <!-- Adena -->
+		<production id="83737" count="1" /> <!-- Augmenting Stone Exchange Coupon -->
+	</item>
+	<item>
+		<ingredient id="82399" count="1" /> <!-- Augmenting Stone: Mask -->
+		<ingredient id="57" count="50000000" /> <!-- Adena -->
+		<production id="83737" count="1" /> <!-- Augmenting Stone Exchange Coupon -->
+	</item>
+	<item>
+		<ingredient id="82400" count="1" /> <!-- Augmenting Stone Pack -->
+		<ingredient id="57" count="50000000" /> <!-- Adena -->
+		<production id="83737" count="1" /> <!-- Augmenting Stone Exchange Coupon -->
+	</item>
+</list>

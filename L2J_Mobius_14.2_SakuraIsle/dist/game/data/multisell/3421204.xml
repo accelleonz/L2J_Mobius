@@ -4,108 +4,122 @@
 		<npc>34212</npc> <!-- Black -->
 	</npcs>
 	<item>
-		<ingredient id="80205" count="1" /> <!-- Bloody Leviathan Helmet -->
+		<ingredient id="80205" count="1" /> <!-- Bloody Leviathan Helmet (Heavy armor) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="300000000" /> <!-- Adena -->
-		<production id="80220" count="1" /> <!-- Dark Leviathan Helmet -->
+		<ingredient id="57" count="200000000" /> <!-- Adena -->
+		<production id="80220" count="1" /> <!-- Dark Leviathan Helmet (Heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="80206" count="1" /> <!-- Bloody Leviathan Breastplate -->
+		<ingredient id="80206" count="1" /> <!-- Bloody Leviathan Breastplate (Heavy armor) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="810000000" /> <!-- Adena -->
-		<production id="80221" count="1" /> <!-- Dark Leviathan Breastplate -->
+		<ingredient id="57" count="540000000" /> <!-- Adena -->
+		<production id="80221" count="1" /> <!-- Dark Leviathan Breastplate (Heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="80207" count="1" /> <!-- Bloody Leviathan Gaiters -->
+		<ingredient id="80207" count="1" /> <!-- Bloody Leviathan Gaiters (Heavy armor) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="660000000" /> <!-- Adena -->
-		<production id="80222" count="1" /> <!-- Dark Leviathan Gaiters -->
+		<ingredient id="57" count="440000000" /> <!-- Adena -->
+		<production id="80222" count="1" /> <!-- Dark Leviathan Gaiters (Heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="80208" count="1" /> <!-- Bloody Leviathan Gauntlets -->
+		<ingredient id="80208" count="1" /> <!-- Bloody Leviathan Gauntlets (Heavy armor) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="180000000" /> <!-- Adena -->
-		<production id="80223" count="1" /> <!-- Dark Leviathan Gauntlets -->
+		<ingredient id="57" count="120000000" /> <!-- Adena -->
+		<production id="80223" count="1" /> <!-- Dark Leviathan Gauntlets (Heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="80209" count="1" /> <!-- Bloody Leviathan Boots -->
+		<ingredient id="80209" count="1" /> <!-- Bloody Leviathan Boots (Heavy armor) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="180000000" /> <!-- Adena -->
-		<production id="80224" count="1" /> <!-- Dark Leviathan Boots -->
+		<ingredient id="57" count="120000000" /> <!-- Adena -->
+		<production id="80224" count="1" /> <!-- Dark Leviathan Boots (Heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="80210" count="1" /> <!-- Bloody Leviathan Leather Helmet -->
+		<ingredient id="80210" count="1" /> <!-- Bloody Leviathan Leather Helmet (Light armor) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="300000000" /> <!-- Adena -->
-		<production id="80225" count="1" /> <!-- Dark Leviathan Leather Helmet -->
+		<ingredient id="57" count="200000000" /> <!-- Adena -->
+		<production id="80225" count="1" /> <!-- Dark Leviathan Leather Helmet (Light armor) -->
 	</item>
 	<item>
-		<ingredient id="80211" count="1" /> <!-- Bloody Leviathan Leather Armor -->
+		<ingredient id="80211" count="1" /> <!-- Bloody Leviathan Leather Armor (Light armor) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="810000000" /> <!-- Adena -->
-		<production id="80226" count="1" /> <!-- Dark Leviathan Leather Armor -->
+		<ingredient id="57" count="540000000" /> <!-- Adena -->
+		<production id="80226" count="1" /> <!-- Dark Leviathan Leather Armor (Light armor) -->
 	</item>
 	<item>
-		<ingredient id="80212" count="1" /> <!-- Bloody Leviathan Leather Leggings -->
+		<ingredient id="80212" count="1" /> <!-- Bloody Leviathan Leather Leggings (Light armor) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="660000000" /> <!-- Adena -->
-		<production id="80227" count="1" /> <!-- Dark Leviathan Leather Leggings -->
+		<ingredient id="57" count="440000000" /> <!-- Adena -->
+		<production id="80227" count="1" /> <!-- Dark Leviathan Leather Leggings (Light armor) -->
 	</item>
 	<item>
-		<ingredient id="80213" count="1" /> <!-- Bloody Leviathan Leather Gloves -->
+		<ingredient id="80213" count="1" /> <!-- Bloody Leviathan Leather Gloves (Light armor) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="180000000" /> <!-- Adena -->
-		<production id="80228" count="1" /> <!-- Dark Leviathan Leather Gloves -->
+		<ingredient id="57" count="120000000" /> <!-- Adena -->
+		<production id="80228" count="1" /> <!-- Dark Leviathan Leather Gloves (Light armor) -->
 	</item>
 	<item>
-		<ingredient id="80214" count="1" /> <!-- Bloody Leviathan Leather Boots -->
+		<ingredient id="80214" count="1" /> <!-- Bloody Leviathan Leather Boots (Light armor) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="180000000" /> <!-- Adena -->
-		<production id="80229" count="1" /> <!-- Dark Leviathan Leather Boots -->
+		<ingredient id="57" count="120000000" /> <!-- Adena -->
+		<production id="80229" count="1" /> <!-- Dark Leviathan Leather Boots (Light armor) -->
 	</item>
 	<item>
-		<ingredient id="80215" count="1" /> <!-- Bloody Leviathan Circlet -->
+		<ingredient id="80215" count="1" /> <!-- Bloody Leviathan Circlet (Robe) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="300000000" /> <!-- Adena -->
-		<production id="80230" count="1" /> <!-- Dark Leviathan Circlet -->
+		<ingredient id="57" count="200000000" /> <!-- Adena -->
+		<production id="80230" count="1" /> <!-- Dark Leviathan Circlet (Robe) -->
 	</item>
 	<item>
-		<ingredient id="80216" count="1" /> <!-- Bloody Leviathan Tunic -->
+		<ingredient id="80216" count="1" /> <!-- Bloody Leviathan Tunic (Robe) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="810000000" /> <!-- Adena -->
-		<production id="80231" count="1" /> <!-- Dark Leviathan Tunic -->
+		<ingredient id="57" count="540000000" /> <!-- Adena -->
+		<production id="80231" count="1" /> <!-- Dark Leviathan Tunic (Robe) -->
 	</item>
 	<item>
-		<ingredient id="80217" count="1" /> <!-- Bloody Leviathan Stockings -->
+		<ingredient id="80217" count="1" /> <!-- Bloody Leviathan Stockings (Robe) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="660000000" /> <!-- Adena -->
-		<production id="80232" count="1" /> <!-- Dark Leviathan Stockings -->
+		<ingredient id="57" count="440000000" /> <!-- Adena -->
+		<production id="80232" count="1" /> <!-- Dark Leviathan Stockings (Robe) -->
 	</item>
 	<item>
-		<ingredient id="80218" count="1" /> <!-- Bloody Leviathan Gloves -->
+		<ingredient id="80218" count="1" /> <!-- Bloody Leviathan Gloves (Robe) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="180000000" /> <!-- Adena -->
-		<production id="80233" count="1" /> <!-- Dark Leviathan Gloves -->
+		<ingredient id="57" count="120000000" /> <!-- Adena -->
+		<production id="80233" count="1" /> <!-- Dark Leviathan Gloves (Robe) -->
 	</item>
 	<item>
-		<ingredient id="80219" count="1" /> <!-- Bloody Leviathan Shoes -->
+		<ingredient id="80219" count="1" /> <!-- Bloody Leviathan Shoes (Robe) -->
 		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
 		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
-		<ingredient id="57" count="180000000" /> <!-- Adena -->
-		<production id="80234" count="1" /> <!-- Dark Leviathan Shoes -->
+		<ingredient id="57" count="120000000" /> <!-- Adena -->
+		<production id="80234" count="1" /> <!-- Dark Leviathan Shoes (Robe) -->
+	</item>
+	<item>
+		<ingredient id="82810" count="1" /> <!-- Bloody Leviathan Shield -->
+		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
+		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
+		<ingredient id="57" count="440000000" /> <!-- Adena -->
+		<production id="82808" count="1" /> <!-- Dark Leviathan Shield -->
+	</item>
+	<item>
+		<ingredient id="82811" count="1" /> <!-- Bloody Leviathan Sigil -->
+		<ingredient id="35567" count="2" /> <!-- Dark Armor Upgrade Stone -->
+		<ingredient id="35569" count="2" /> <!-- Bloody Armor Upgrade Stone -->
+		<ingredient id="57" count="440000000" /> <!-- Adena -->
+		<production id="82809" count="1" /> <!-- Dark Leviathan Sigil -->
 	</item>
 </list>

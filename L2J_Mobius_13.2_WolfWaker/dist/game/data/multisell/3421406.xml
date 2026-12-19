@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list maintainEnchantment="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<npcs>
+		<npc>34214</npc> <!-- Blue -->
+	</npcs>
+	<item>
+		<ingredient id="80873" count="1" /> <!-- Bloodstained Zariche Shaper -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83186" count="1" /> <!-- Bloodstained Zariche Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80874" count="1" /> <!-- Bloodstained Zariche Cutter -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83186" count="1" /> <!-- Bloodstained Zariche Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80875" count="1" /> <!-- Bloodstained Zariche Slasher -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83186" count="1" /> <!-- Bloodstained Zariche Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80876" count="1" /> <!-- Bloodstained Zariche Avenger -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83186" count="1" /> <!-- Bloodstained Zariche Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80877" count="1" /> <!-- Bloodstained Zariche Fighter -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83186" count="1" /> <!-- Bloodstained Zariche Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80878" count="1" /> <!-- Bloodstained Zariche Stormer -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83186" count="1" /> <!-- Bloodstained Zariche Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80879" count="1" /> <!-- Bloodstained Zariche Thrower -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83186" count="1" /> <!-- Bloodstained Zariche Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80880" count="1" /> <!-- Bloodstained Zariche Guardian -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83186" count="1" /> <!-- Bloodstained Zariche Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80881" count="1" /> <!-- Bloodstained Zariche Buster -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83186" count="1" /> <!-- Bloodstained Zariche Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80882" count="1" /> <!-- Bloodstained Zariche Caster -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83186" count="1" /> <!-- Bloodstained Zariche Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80883" count="1" /> <!-- Bloodstained Zariche Retributer -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83186" count="1" /> <!-- Bloodstained Zariche Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80884" count="1" /> <!-- Bloodstained Zariche Dual Swords -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83186" count="1" /> <!-- Bloodstained Zariche Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80885" count="1" /> <!-- Bloodstained Zariche Dual Daggers -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83186" count="1" /> <!-- Bloodstained Zariche Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80886" count="1" /> <!-- Bloodstained Zariche Dual Blunt Weapon -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83186" count="1" /> <!-- Bloodstained Zariche Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80887" count="1" /> <!-- Bloodstained Akamanah Shaper -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83187" count="1" /> <!-- Bloodstained Akamanah Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80888" count="1" /> <!-- Bloodstained Akamanah Cutter -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83187" count="1" /> <!-- Bloodstained Akamanah Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80889" count="1" /> <!-- Bloodstained Akamanah Slasher -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83187" count="1" /> <!-- Bloodstained Akamanah Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80890" count="1" /> <!-- Bloodstained Akamanah Avenger -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83187" count="1" /> <!-- Bloodstained Akamanah Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80891" count="1" /> <!-- Bloodstained Akamanah Fighter -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83187" count="1" /> <!-- Bloodstained Akamanah Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80892" count="1" /> <!-- Bloodstained Akamanah Stormer -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83187" count="1" /> <!-- Bloodstained Akamanah Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80893" count="1" /> <!-- Bloodstained Akamanah Thrower -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83187" count="1" /> <!-- Bloodstained Akamanah Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80894" count="1" /> <!-- Bloodstained Akamanah Guardian -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83187" count="1" /> <!-- Bloodstained Akamanah Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80895" count="1" /> <!-- Bloodstained Akamanah Buster -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83187" count="1" /> <!-- Bloodstained Akamanah Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80896" count="1" /> <!-- Bloodstained Akamanah Caster -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83187" count="1" /> <!-- Bloodstained Akamanah Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80897" count="1" /> <!-- Bloodstained Akamanah Retributer -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83187" count="1" /> <!-- Bloodstained Akamanah Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80898" count="1" /> <!-- Bloodstained Akamanah Dual Swords -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83187" count="1" /> <!-- Bloodstained Akamanah Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80899" count="1" /> <!-- Bloodstained Akamanah Dual Daggers -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83187" count="1" /> <!-- Bloodstained Akamanah Weapon Pack (Event) -->
+	</item>
+	<item>
+		<ingredient id="80900" count="1" /> <!-- Bloodstained Akamanah Dual Blunt Weapon -->
+		<ingredient id="48472" count="55000" /> <!-- Einhasad's Golden Coin -->
+		<production id="83187" count="1" /> <!-- Bloodstained Akamanah Weapon Pack (Event) -->
+	</item>
+</list>

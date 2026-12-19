@@ -1208,26 +1208,212 @@
 		<hitTime>1500</hitTime>
 	</skill>
 	<skill id="32264" toLevel="1" name="Red's Elysium Blessing">
-		<!-- For 24 h., Max HP/ MP/ CP +30%, P. Atk./ M. Atk./ P. Def./ M. Def. +30%, Atk. Spd./ Casting Spd. +10%, Speed +20, Attribute Attack/ Resistance +100, damage +10%, all attack power +10%, acquired XP/ SP +30%, received damage -24 h.0, Skill MP Consumption -24 h.1. The effect remains after death. Cannot be used in the Olympiad or the Ceremony of Chaos. -->
+		<!-- For 24 h., Max HP/ MP/ CP +30%, P. Atk./ M. Atk./ P. Def./ M. Def. +30%, Atk. Spd./ Casting Spd. +10%, Speed +20, Attribute Attack/ Resistance +100, damage +10%, all attack power +10%, acquired XP/ SP +30%, received damage -10%, Skill MP Consumption -24 h.1. The effect remains after death. Cannot be used in the Olympiad or the Ceremony of Chaos. -->
 		<icon>icon.ev_libra_red_buff1</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>6</abnormalLevel>
+		<abnormalTime>86400</abnormalTime>
+		<abnormalType>BR_EVENT_BUF1</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<blockedInOlympiad>true</blockedInOlympiad>
 		<castRange>900</castRange>
+		<canBeDispelled>false</canBeDispelled>
 		<effectPoint>1</effectPoint>
+		<hitTime>0</hitTime>
+		<irreplaceableBuff>true</irreplaceableBuff>
 		<isMagic>4</isMagic>
+		<magicCriticalRate>5</magicCriticalRate>
+		<stayAfterDeath>true</stayAfterDeath>
+		<effects>
+			<effect name="MaxHp">
+				<amount>30</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MaxMp">
+				<amount>30</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MaxCp">
+				<amount>30</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>30</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>30</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>30</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>30</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalAttackSpeed">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="Speed">
+				<amount>20</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicMpCost">
+				<amount>-15</amount>
+				<mode>PER</mode>
+				<magicType>0</magicType>
+			</effect>
+			<effect name="MagicMpCost">
+				<amount>-15</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+			<effect name="AttackAttributeAdd">
+				<amount>100</amount>
+			</effect>
+			<effect name="DefenceAttribute">
+				<amount>100</amount>
+				<attribute>FIRE</attribute>
+			</effect>
+			<effect name="DefenceAttribute">
+				<amount>100</amount>
+				<attribute>WATER</attribute>
+			</effect>
+			<effect name="DefenceAttribute">
+				<amount>100</amount>
+				<attribute>WIND</attribute>
+			</effect>
+			<effect name="DefenceAttribute">
+				<amount>100</amount>
+				<attribute>EARTH</attribute>
+			</effect>
+			<effect name="DefenceAttribute">
+				<amount>100</amount>
+				<attribute>HOLY</attribute>
+			</effect>
+			<effect name="DefenceAttribute">
+				<amount>100</amount>
+				<attribute>DARK</attribute>
+			</effect>
+			<effect name="MagicalSkillPower">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvpPhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvpPhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvpMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-10</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-10</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+			<effect name="ExpModify">
+				<amount>30</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>30</amount>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="32265" toLevel="1" name="Vitality Recovery From Elysium Research">
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
 		<effectPoint>1</effectPoint>
 		<isMagic>4</isMagic>
+		<effects>
+			<effect name="VitalityPointUp">
+				<value>35000</value>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="32266" toLevel="25" name="Green's Elysium Vital Research Lv. 1">
 		<!-- Volunteered for Green's research. Gathering Mother Nature's energy recovers some Vitality 1 time(s) per h. Maximum buff level: 24). -->
 		<icon>icon.ev_libra_green_buff1</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>3600</abnormalTime>
+		<abnormalType>BR_EVENT_BUF2</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<canBeDispelled>false</canBeDispelled>
 		<castRange>900</castRange>
 		<effectPoint>1</effectPoint>
+		<irreplaceableBuff>true</irreplaceableBuff>
+		<isTriggeredSkill>true</isTriggeredSkill>
 		<isMagic>4</isMagic>
+		<stayAfterDeath>true</stayAfterDeath>
+		<endEffects>
+			<effect name="CallSkill">
+				<skillId>32265</skillId> <!-- Vitality Recovery From Elysium Research -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="CallSkill" fromLevel="1" toLevel="23">
+				<skillId>32266</skillId> <!-- Green's Elysium Vital Research -->
+				<skillLevel>
+					<value level="1">2</value>
+					<value level="2">3</value>
+					<value level="3">4</value>
+					<value level="4">5</value>
+					<value level="5">6</value>
+					<value level="6">7</value>
+					<value level="7">8</value>
+					<value level="8">9</value>
+					<value level="9">10</value>
+					<value level="10">11</value>
+					<value level="11">12</value>
+					<value level="12">13</value>
+					<value level="13">14</value>
+					<value level="14">15</value>
+					<value level="15">16</value>
+					<value level="16">17</value>
+					<value level="17">18</value>
+					<value level="18">19</value>
+					<value level="19">20</value>
+					<value level="20">21</value>
+					<value level="21">22</value>
+					<value level="22">23</value>
+					<value level="23">24</value>
+				</skillLevel>
+			</effect>
+		</endEffects>
 	</skill>
 	<skill id="32267" toLevel="1" name="Blue's Raid Blessing">
 		<!-- Temporary Raid Herald Blue's blessing increases raid points you gain by 100% for 30 min. -->

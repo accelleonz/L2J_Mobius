@@ -4,103 +4,78 @@
 		<npc>34214</npc> <!-- Blue -->
 	</npcs>
 	<item>
-		<ingredient count="1" id="46448" /> <!-- Kain's Soul Crystal Lv. 5 -->
-		<ingredient count="2500000" id="57" /> <!-- Adena -->
-		<production count="1" id="80444" /> <!-- Soul Crystal Box Lv. 5 -->
+		<ingredient id="46496" count="1" /> <!-- Pantheon's Soul Crystal Lv. 8 -->
+		<ingredient id="57" count="30000000" /> <!-- Adena -->
+		<production id="82355" count="1" /> <!-- Soul Crystal Box Lv. 8 (Event) -->
 	</item>
 	<item>
-		<ingredient count="1" id="46463" /> <!-- Mermoden's Soul Crystal Lv. 5 -->
-		<ingredient count="2500000" id="57" /> <!-- Adena -->
-		<production count="1" id="80444" /> <!-- Soul Crystal Box Lv. 5 -->
+		<ingredient id="46511" count="1" /> <!-- Lionel's Soul Crystal Lv. 8 -->
+		<ingredient id="57" count="30000000" /> <!-- Adena -->
+		<production id="82355" count="1" /> <!-- Soul Crystal Box Lv. 8 (Event) -->
 	</item>
 	<item>
-		<ingredient count="1" id="46478" /> <!-- Leona's Soul Crystal Lv. 5 -->
-		<ingredient count="2500000" id="57" /> <!-- Adena -->
-		<production count="1" id="80444" /> <!-- Soul Crystal Box Lv. 5 -->
+		<ingredient id="46481" count="1" /> <!-- Leona's Soul Crystal Lv. 8 -->
+		<ingredient id="57" count="30000000" /> <!-- Adena -->
+		<production id="82355" count="1" /> <!-- Soul Crystal Box Lv. 8 (Event) -->
 	</item>
 	<item>
-		<ingredient count="1" id="46493" /> <!-- Pantheon's Soul Crystal Lv. 5 -->
-		<ingredient count="2500000" id="57" /> <!-- Adena -->
-		<production count="1" id="80444" /> <!-- Soul Crystal Box Lv. 5 -->
+		<ingredient id="46466" count="1" /> <!-- Mermoden's Soul Crystal Lv. 8 -->
+		<ingredient id="57" count="30000000" /> <!-- Adena -->
+		<production id="82355" count="1" /> <!-- Soul Crystal Box Lv. 8 (Event) -->
 	</item>
 	<item>
-		<ingredient count="1" id="46508" /> <!-- Lionel's Soul Crystal Lv. 5 -->
-		<ingredient count="2500000" id="57" /> <!-- Adena -->
-		<production count="1" id="80444" /> <!-- Soul Crystal Box Lv. 5 -->
+		<ingredient id="46451" count="1" /> <!-- Kain's Soul Crystal Lv. 8 -->
+		<ingredient id="57" count="30000000" /> <!-- Adena -->
+		<production id="82355" count="1" /> <!-- Soul Crystal Box Lv. 8 (Event) -->
 	</item>
 	<item>
-		<ingredient count="1" id="46449" /> <!-- Kain's Soul Crystal Lv. 6 -->
-		<ingredient count="7500000" id="57" /> <!-- Adena -->
-		<production count="1" id="81743" /> <!-- Soul Crystal Box Lv. 6 -->
+		<ingredient id="46497" count="1" /> <!-- Pantheon's Soul Crystal Lv. 9 -->
+		<ingredient id="57" count="60000000" /> <!-- Adena -->
+		<production id="82979" count="1" /> <!-- Soul Crystal Box Lv. 9 (Event) -->
 	</item>
 	<item>
-		<ingredient count="1" id="46464" /> <!-- Mermoden's Soul Crystal Lv. 6 -->
-		<ingredient count="7500000" id="57" /> <!-- Adena -->
-		<production count="1" id="81743" /> <!-- Soul Crystal Box Lv. 6 -->
+		<ingredient id="46512" count="1" /> <!-- Lionel's Soul Crystal Lv. 9 -->
+		<ingredient id="57" count="60000000" /> <!-- Adena -->
+		<production id="82979" count="1" /> <!-- Soul Crystal Box Lv. 9 (Event) -->
 	</item>
 	<item>
-		<ingredient count="1" id="46479" /> <!-- Leona's Soul Crystal Lv. 6 -->
-		<ingredient count="7500000" id="57" /> <!-- Adena -->
-		<production count="1" id="81743" /> <!-- Soul Crystal Box Lv. 6 -->
+		<ingredient id="46482" count="1" /> <!-- Leona's Soul Crystal Lv. 9 -->
+		<ingredient id="57" count="60000000" /> <!-- Adena -->
+		<production id="82979" count="1" /> <!-- Soul Crystal Box Lv. 9 (Event) -->
 	</item>
 	<item>
-		<ingredient count="1" id="46494" /> <!-- Pantheon's Soul Crystal Lv. 6 -->
-		<ingredient count="7500000" id="57" /> <!-- Adena -->
-		<production count="1" id="81743" /> <!-- Soul Crystal Box Lv. 6 -->
+		<ingredient id="46467" count="1" /> <!-- Mermoden's Soul Crystal Lv. 9 -->
+		<ingredient id="57" count="60000000" /> <!-- Adena -->
+		<production id="82979" count="1" /> <!-- Soul Crystal Box Lv. 9 (Event) -->
 	</item>
 	<item>
-		<ingredient count="1" id="46509" /> <!-- Lionel's Soul Crystal Lv. 6 -->
-		<ingredient count="7500000" id="57" /> <!-- Adena -->
-		<production count="1" id="81743" /> <!-- Soul Crystal Box Lv. 6 -->
+		<ingredient id="46452" count="1" /> <!-- Kain's Soul Crystal Lv. 9 -->
+		<ingredient id="57" count="60000000" /> <!-- Adena -->
+		<production id="82979" count="1" /> <!-- Soul Crystal Box Lv. 9 (Event) -->
 	</item>
 	<item>
-		<ingredient count="1" id="46450" /> <!-- Kain's Soul Crystal Lv. 7 -->
-		<ingredient count="15000000" id="57" /> <!-- Adena -->
-		<production count="1" id="82354" /> <!-- Soul Crystal Box Lv. 7 -->
+		<ingredient id="46498" count="1" /> <!-- Pantheon's Soul Crystal Lv. 10 -->
+		<ingredient id="57" count="120000000" /> <!-- Adena -->
+		<production id="82980" count="1" /> <!-- Soul Crystal Box Lv. 10 (Event) -->
 	</item>
 	<item>
-		<ingredient count="1" id="46465" /> <!-- Mermoden's Soul Crystal Lv. 7 -->
-		<ingredient count="15000000" id="57" /> <!-- Adena -->
-		<production count="1" id="82354" /> <!-- Soul Crystal Box Lv. 7 -->
+		<ingredient id="46513" count="1" /> <!-- Lionel's Soul Crystal Lv. 10 -->
+		<ingredient id="57" count="120000000" /> <!-- Adena -->
+		<production id="82980" count="1" /> <!-- Soul Crystal Box Lv. 10 (Event) -->
 	</item>
 	<item>
-		<ingredient count="1" id="46480" /> <!-- Leona's Soul Crystal Lv. 7 -->
-		<ingredient count="15000000" id="57" /> <!-- Adena -->
-		<production count="1" id="82354" /> <!-- Soul Crystal Box Lv. 7 -->
+		<ingredient id="46483" count="1" /> <!-- Leona's Soul Crystal Lv. 10 -->
+		<ingredient id="57" count="120000000" /> <!-- Adena -->
+		<production id="82980" count="1" /> <!-- Soul Crystal Box Lv. 10 (Event) -->
 	</item>
 	<item>
-		<ingredient count="1" id="46495" /> <!-- Pantheon's Soul Crystal Lv. 7 -->
-		<ingredient count="15000000" id="57" /> <!-- Adena -->
-		<production count="1" id="82354" /> <!-- Soul Crystal Box Lv. 7 -->
+		<ingredient id="46468" count="1" /> <!-- Mermoden's Soul Crystal Lv. 10 -->
+		<ingredient id="57" count="120000000" /> <!-- Adena -->
+		<production id="82980" count="1" /> <!-- Soul Crystal Box Lv. 10 (Event) -->
 	</item>
 	<item>
-		<ingredient count="1" id="46510" /> <!-- Lionel's Soul Crystal Lv. 7 -->
-		<ingredient count="15000000" id="57" /> <!-- Adena -->
-		<production count="1" id="82354" /> <!-- Soul Crystal Box Lv. 7 -->
-	</item>
-	<item>
-		<ingredient count="1" id="46451" /> <!-- Kain's Soul Crystal Lv. 8 -->
-		<ingredient count="30000000" id="57" /> <!-- Adena -->
-		<production count="1" id="82355" /> <!-- Soul Crystal Box Lv. 8 -->
-	</item>
-	<item>
-		<ingredient count="1" id="46466" /> <!-- Mermoden's Soul Crystal Lv. 8 -->
-		<ingredient count="30000000" id="57" /> <!-- Adena -->
-		<production count="1" id="82355" /> <!-- Soul Crystal Box Lv. 8 -->
-	</item>
-	<item>
-		<ingredient count="1" id="46481" /> <!-- Leona's Soul Crystal Lv. 8 -->
-		<ingredient count="30000000" id="57" /> <!-- Adena -->
-		<production count="1" id="82355" /> <!-- Soul Crystal Box Lv. 8 -->
-	</item>
-	<item>
-		<ingredient count="1" id="46496" /> <!-- Pantheon's Soul Crystal Lv. 8 -->
-		<ingredient count="30000000" id="57" /> <!-- Adena -->
-		<production count="1" id="82355" /> <!-- Soul Crystal Box Lv. 8 -->
-	</item>
-	<item>
-		<ingredient count="1" id="46511" /> <!-- Lionel's Soul Crystal Lv. 8 -->
-		<ingredient count="30000000" id="57" /> <!-- Adena -->
-		<production count="1" id="82355" /> <!-- Soul Crystal Box Lv. 8 -->
+		<ingredient id="46453" count="1" /> <!-- Kain's Soul Crystal Lv. 10 -->
+		<ingredient id="57" count="120000000" /> <!-- Adena -->
+		<production id="82980" count="1" /> <!-- Soul Crystal Box Lv. 10 (Event) -->
 	</item>
 </list>

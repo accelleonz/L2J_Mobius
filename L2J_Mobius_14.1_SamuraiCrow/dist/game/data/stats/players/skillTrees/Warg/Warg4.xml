@@ -52,7 +52,7 @@
 			<item id="81887,39738" count="32" /> <!-- Rune Stone -->
 		</skill>
 		<skill skillName="Enormous Wolf" skillId="31479" skillLevel="2" getLevel="120" levelUpSp="436393">
-			<item id="81453" count="2" /> <!-- Enhanced Rune Stone -->
+			<item id="81453,82356" count="2" /> <!-- Enhanced Rune Stone -->
 		</skill>
 		<skill skillName="Eraton's Spear" skillId="30930" skillLevel="1" getLevel="115" levelUpSp="436393" autoGet="false">
 			<item id="81889" count="1" /> <!-- Eraton's Historical Book -->
@@ -123,7 +123,7 @@
 			<item id="81887,39738" count="64" /> <!-- Rune Stone -->
 		</skill>
 		<skill skillName="Wolf Strike" skillId="31461" skillLevel="1" getLevel="110" levelUpSp="0">
-			<item id="81453" count="2" /> <!-- Enhanced Rune Stone -->
+			<item id="81453,82356" count="2" /> <!-- Enhanced Rune Stone -->
 		</skill>
 		<skill skillName="Wolf Sprint" skillId="31481" skillLevel="1" getLevel="85" autoGet="true" />
 		
@@ -179,10 +179,10 @@
 		<skill skillName="Warg's Heavy Armor Mastery" skillId="31451" skillLevel="7" getLevel="118" levelUpSp="436393" />
 		<skill skillName="Warg's Heavy Armor Mastery" skillId="31451" skillLevel="8" getLevel="120" levelUpSp="436393" />
 		<skill skillName="Werewolf's Awakening" skillId="31454" skillLevel="2" getLevel="110" levelUpSp="436393">
-			<item id="81453" count="1" /> <!-- Enhanced Rune Stone -->
+			<item id="81453,82356" count="1" /> <!-- Enhanced Rune Stone -->
 		</skill>
 		<skill skillName="Werewolf's Awakening" skillId="31454" skillLevel="3" getLevel="120" levelUpSp="436393">
-			<item id="81453" count="1" /> <!-- Enhanced Rune Stone -->
+			<item id="81453,82356" count="1" /> <!-- Enhanced Rune Stone -->
 		</skill>
 		<skill skillName="Warg Power" skillId="31456" skillLevel="1" getLevel="85" autoGet="true" />
 		<skill skillName="Warg's Defense Mastery" skillId="31452" skillLevel="1" getLevel="85" levelUpSp="0" />
@@ -195,7 +195,7 @@
 		<skill skillName="Awakening of Hidden Power" skillId="31453" skillLevel="4" getLevel="99" levelUpSp="500" />
 		<skill skillName="Awakening of Hidden Power" skillId="31453" skillLevel="5" getLevel="115" levelUpSp="436393" />
 		<skill skillName="Warg's Glory" skillId="31480" skillLevel="1" getLevel="120" levelUpSp="436393">
-			<item id="81453" count="1" /> <!-- Enhanced Rune Stone -->
+			<item id="81453,82356" count="1" /> <!-- Enhanced Rune Stone -->
 		</skill>
 		
 		<skill skillName="Accuracy Bonus" skillId="62204" skillLevel="1" getLevel="85" autoGet="true" />

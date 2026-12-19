@@ -5,32 +5,32 @@
 	</npcs>
 	<item>
 		<ingredient id="48207" count="1" /> <!-- Radiant Wizard's Circlet -->
-		<ingredient id="57" count="1500000000" /> <!-- Adena -->
+		<ingredient id="57" count="1000000000" /> <!-- Adena -->
 		<production id="48204" count="1" /> <!-- Radiant Warrior's Circlet -->
 	</item>
 	<item>
 		<ingredient id="48210" count="1" /> <!-- Radiant Knight's Circlet -->
-		<ingredient id="57" count="1500000000" /> <!-- Adena -->
+		<ingredient id="57" count="1000000000" /> <!-- Adena -->
 		<production id="48204" count="1" /> <!-- Radiant Warrior's Circlet -->
 	</item>
 	<item>
 		<ingredient id="48204" count="1" /> <!-- Radiant Warrior's Circlet -->
-		<ingredient id="57" count="1500000000" /> <!-- Adena -->
+		<ingredient id="57" count="1000000000" /> <!-- Adena -->
 		<production id="48207" count="1" /> <!-- Radiant Wizard's Circlet -->
 	</item>
 	<item>
 		<ingredient id="48210" count="1" /> <!-- Radiant Knight's Circlet -->
-		<ingredient id="57" count="1500000000" /> <!-- Adena -->
+		<ingredient id="57" count="1000000000" /> <!-- Adena -->
 		<production id="48207" count="1" /> <!-- Radiant Wizard's Circlet -->
 	</item>
 	<item>
 		<ingredient id="48204" count="1" /> <!-- Radiant Warrior's Circlet -->
-		<ingredient id="57" count="1500000000" /> <!-- Adena -->
+		<ingredient id="57" count="1000000000" /> <!-- Adena -->
 		<production id="48210" count="1" /> <!-- Radiant Knight's Circlet -->
 	</item>
 	<item>
 		<ingredient id="48207" count="1" /> <!-- Radiant Wizard's Circlet -->
-		<ingredient id="57" count="1500000000" /> <!-- Adena -->
+		<ingredient id="57" count="1000000000" /> <!-- Adena -->
 		<production id="48210" count="1" /> <!-- Radiant Knight's Circlet -->
 	</item>
 </list>

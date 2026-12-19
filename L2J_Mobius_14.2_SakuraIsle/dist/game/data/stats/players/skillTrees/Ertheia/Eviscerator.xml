@@ -386,7 +386,7 @@
 		
 		<!-- Orc Village -->
 		<skill skillName="Grounding" skillId="31393" skillLevel="1" getLevel="120" levelUpSp="436393">
-			<item id="81453" count="2" /> <!-- Enhanced Rune Stone -->
+			<item id="81453,82356" count="2" /> <!-- Enhanced Rune Stone -->
 		</skill>
 		<skill skillName="Accuracy Bonus" skillId="62204" skillLevel="1" getLevel="85" autoGet="true" />
 		<skill skillName="Accuracy Bonus" skillId="62204" skillLevel="2" getLevel="120" autoGet="true" />
@@ -413,7 +413,7 @@
 			<item id="81887,39738" count="32" /> <!-- Rune Stone -->
 		</skill>
 		<skill skillName="Grounding" skillId="31393" skillLevel="2" getLevel="115" levelUpSp="436393">
-			<item id="81453" count="1" /> <!-- Enhanced Rune Stone -->
+			<item id="81453,82356" count="1" /> <!-- Enhanced Rune Stone -->
 		</skill>
 	</skillTree>
 </list>

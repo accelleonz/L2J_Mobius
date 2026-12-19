@@ -1,186 +1,646 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <list maintainEnchantment="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
 	<npcs>
 		<npc>34212</npc> <!-- Black -->
 	</npcs>
+	<!-- Armor -->
 	<item>
-		<ingredient id="80196" count="1" /> <!-- Enhanced Leviathan Leather Armor -->
-		<ingredient id="57" count="1800000000" /> <!-- Adena -->
-		<production id="80190" count="1" /> <!-- Enhanced Leviathan Breastplate -->
+		<ingredient id="80196" count="1" /> <!-- Enhanced Leviathan Leather Armor (Light armor) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80190" count="1" /> <!-- Enhanced Leviathan Breastplate (Heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="80197" count="1" /> <!-- Enhanced Leviathan Leather Leggings -->
-		<ingredient id="57" count="1200000000" /> <!-- Adena -->
-		<production id="80191" count="1" /> <!-- Enhanced Leviathan Gaiters -->
+		<ingredient id="80197" count="1" /> <!-- Enhanced Leviathan Leather Leggings (Light armor) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80191" count="1" /> <!-- Enhanced Leviathan Gaiters (Heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="80201" count="1" /> <!-- Enhanced Leviathan Tunic -->
-		<ingredient id="57" count="1800000000" /> <!-- Adena -->
-		<production id="80190" count="1" /> <!-- Enhanced Leviathan Breastplate -->
+		<ingredient id="80195" count="1" /> <!-- Enhanced Leviathan Leather Helmet (Light armor) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80189" count="1" /> <!-- Enhanced Leviathan Helmet (Heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="80202" count="1" /> <!-- Enhanced Leviathan Stockings -->
-		<ingredient id="57" count="1200000000" /> <!-- Adena -->
-		<production id="80191" count="1" /> <!-- Enhanced Leviathan Gaiters -->
+		<ingredient id="80198" count="1" /> <!-- Enhanced Leviathan Leather Gloves (Light armor) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80192" count="1" /> <!-- Enhanced Leviathan Gauntlets (Heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="80190" count="1" /> <!-- Enhanced Leviathan Breastplate -->
-		<ingredient id="57" count="1800000000" /> <!-- Adena -->
-		<production id="80196" count="1" /> <!-- Enhanced Leviathan Leather Armor -->
+		<ingredient id="80199" count="1" /> <!-- Enhanced Leviathan Leather Boots (Light armor) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80193" count="1" /> <!-- Enhanced Leviathan Boots (Heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="80191" count="1" /> <!-- Enhanced Leviathan Gaiters -->
-		<ingredient id="57" count="1200000000" /> <!-- Adena -->
-		<production id="80197" count="1" /> <!-- Enhanced Leviathan Leather Leggings -->
+		<ingredient id="80201" count="1" /> <!-- Enhanced Leviathan Tunic (Robe) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80190" count="1" /> <!-- Enhanced Leviathan Breastplate (Heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="80201" count="1" /> <!-- Enhanced Leviathan Tunic -->
-		<ingredient id="57" count="1800000000" /> <!-- Adena -->
-		<production id="80196" count="1" /> <!-- Enhanced Leviathan Leather Armor -->
+		<ingredient id="80202" count="1" /> <!-- Enhanced Leviathan Stockings (Robe) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80191" count="1" /> <!-- Enhanced Leviathan Gaiters (Heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="80202" count="1" /> <!-- Enhanced Leviathan Stockings -->
-		<ingredient id="57" count="1200000000" /> <!-- Adena -->
-		<production id="80197" count="1" /> <!-- Enhanced Leviathan Leather Leggings -->
+		<ingredient id="80200" count="1" /> <!-- Enhanced Leviathan Circlet (Robe) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80189" count="1" /> <!-- Enhanced Leviathan Helmet (Heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="80190" count="1" /> <!-- Enhanced Leviathan Breastplate -->
-		<ingredient id="57" count="1800000000" /> <!-- Adena -->
-		<production id="80201" count="1" /> <!-- Enhanced Leviathan Tunic -->
+		<ingredient id="80203" count="1" /> <!-- Enhanced Leviathan Gloves (Robe) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80192" count="1" /> <!-- Enhanced Leviathan Gauntlets (Heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="80191" count="1" /> <!-- Enhanced Leviathan Gaiters -->
-		<ingredient id="57" count="1200000000" /> <!-- Adena -->
-		<production id="80202" count="1" /> <!-- Enhanced Leviathan Stockings -->
+		<ingredient id="80204" count="1" /> <!-- Enhanced Leviathan Shoes (Robe) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80193" count="1" /> <!-- Enhanced Leviathan Boots (Heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="80196" count="1" /> <!-- Enhanced Leviathan Leather Armor -->
-		<ingredient id="57" count="1800000000" /> <!-- Adena -->
-		<production id="80201" count="1" /> <!-- Enhanced Leviathan Tunic -->
+		<ingredient id="80190" count="1" /> <!-- Enhanced Leviathan Breastplate (Heavy armor) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80196" count="1" /> <!-- Enhanced Leviathan Leather Armor (Light armor) -->
 	</item>
 	<item>
-		<ingredient id="80197" count="1" /> <!-- Enhanced Leviathan Leather Leggings -->
-		<ingredient id="57" count="1200000000" /> <!-- Adena -->
-		<production id="80202" count="1" /> <!-- Enhanced Leviathan Stockings -->
+		<ingredient id="80191" count="1" /> <!-- Enhanced Leviathan Gaiters (Heavy armor) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80197" count="1" /> <!-- Enhanced Leviathan Leather Leggings (Light armor) -->
 	</item>
 	<item>
-		<ingredient id="80211" count="1" /> <!-- Bloody Leviathan Leather Armor -->
-		<ingredient id="57" count="1800000000" /> <!-- Adena -->
-		<production id="80206" count="1" /> <!-- Bloody Leviathan Breastplate -->
+		<ingredient id="80189" count="1" /> <!-- Enhanced Leviathan Helmet (Heavy armor) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80195" count="1" /> <!-- Enhanced Leviathan Leather Helmet (Light armor) -->
 	</item>
 	<item>
-		<ingredient id="80212" count="1" /> <!-- Bloody Leviathan Leather Leggings -->
-		<ingredient id="57" count="1200000000" /> <!-- Adena -->
-		<production id="80207" count="1" /> <!-- Bloody Leviathan Gaiters -->
+		<ingredient id="80192" count="1" /> <!-- Enhanced Leviathan Gauntlets (Heavy armor) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80198" count="1" /> <!-- Enhanced Leviathan Leather Gloves (Light armor) -->
 	</item>
 	<item>
-		<ingredient id="80216" count="1" /> <!-- Bloody Leviathan Tunic -->
-		<ingredient id="57" count="1800000000" /> <!-- Adena -->
-		<production id="80206" count="1" /> <!-- Bloody Leviathan Breastplate -->
+		<ingredient id="80193" count="1" /> <!-- Enhanced Leviathan Boots (Heavy armor) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80199" count="1" /> <!-- Enhanced Leviathan Leather Boots (Light armor) -->
 	</item>
 	<item>
-		<ingredient id="80217" count="1" /> <!-- Bloody Leviathan Stockings -->
-		<ingredient id="57" count="1200000000" /> <!-- Adena -->
-		<production id="80207" count="1" /> <!-- Bloody Leviathan Gaiters -->
+		<ingredient id="80201" count="1" /> <!-- Enhanced Leviathan Tunic (Robe) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80196" count="1" /> <!-- Enhanced Leviathan Leather Armor (Light armor) -->
 	</item>
 	<item>
-		<ingredient id="80206" count="1" /> <!-- Bloody Leviathan Breastplate -->
-		<ingredient id="57" count="1800000000" /> <!-- Adena -->
-		<production id="80211" count="1" /> <!-- Bloody Leviathan Leather Armor -->
+		<ingredient id="80202" count="1" /> <!-- Enhanced Leviathan Stockings (Robe) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80197" count="1" /> <!-- Enhanced Leviathan Leather Leggings (Light armor) -->
 	</item>
 	<item>
-		<ingredient id="80207" count="1" /> <!-- Bloody Leviathan Gaiters -->
-		<ingredient id="57" count="1200000000" /> <!-- Adena -->
-		<production id="80212" count="1" /> <!-- Bloody Leviathan Leather Leggings -->
+		<ingredient id="80200" count="1" /> <!-- Enhanced Leviathan Circlet (Robe) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80195" count="1" /> <!-- Enhanced Leviathan Leather Helmet (Light armor) -->
 	</item>
 	<item>
-		<ingredient id="80216" count="1" /> <!-- Bloody Leviathan Tunic -->
-		<ingredient id="57" count="1800000000" /> <!-- Adena -->
-		<production id="80211" count="1" /> <!-- Bloody Leviathan Leather Armor -->
+		<ingredient id="80203" count="1" /> <!-- Enhanced Leviathan Gloves (Robe) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80198" count="1" /> <!-- Enhanced Leviathan Leather Gloves (Light armor) -->
 	</item>
 	<item>
-		<ingredient id="80217" count="1" /> <!-- Bloody Leviathan Stockings -->
-		<ingredient id="57" count="1200000000" /> <!-- Adena -->
-		<production id="80212" count="1" /> <!-- Bloody Leviathan Leather Leggings -->
+		<ingredient id="80204" count="1" /> <!-- Enhanced Leviathan Shoes (Robe) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80199" count="1" /> <!-- Enhanced Leviathan Leather Boots (Light armor) -->
 	</item>
 	<item>
-		<ingredient id="80206" count="1" /> <!-- Bloody Leviathan Breastplate -->
-		<ingredient id="57" count="1800000000" /> <!-- Adena -->
-		<production id="80216" count="1" /> <!-- Bloody Leviathan Tunic -->
+		<ingredient id="80190" count="1" /> <!-- Enhanced Leviathan Breastplate (Heavy armor) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80201" count="1" /> <!-- Enhanced Leviathan Tunic (Robe) -->
 	</item>
 	<item>
-		<ingredient id="80207" count="1" /> <!-- Bloody Leviathan Gaiters -->
-		<ingredient id="57" count="1200000000" /> <!-- Adena -->
-		<production id="80217" count="1" /> <!-- Bloody Leviathan Stockings -->
+		<ingredient id="80191" count="1" /> <!-- Enhanced Leviathan Gaiters (Heavy armor) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80202" count="1" /> <!-- Enhanced Leviathan Stockings (Robe) -->
 	</item>
 	<item>
-		<ingredient id="80211" count="1" /> <!-- Bloody Leviathan Leather Armor -->
-		<ingredient id="57" count="1800000000" /> <!-- Adena -->
-		<production id="80216" count="1" /> <!-- Bloody Leviathan Tunic -->
+		<ingredient id="80189" count="1" /> <!-- Enhanced Leviathan Helmet (Heavy armor) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80200" count="1" /> <!-- Enhanced Leviathan Circlet (Robe) -->
 	</item>
 	<item>
-		<ingredient id="80212" count="1" /> <!-- Bloody Leviathan Leather Leggings -->
-		<ingredient id="57" count="1200000000" /> <!-- Adena -->
-		<production id="80217" count="1" /> <!-- Bloody Leviathan Stockings -->
+		<ingredient id="80192" count="1" /> <!-- Enhanced Leviathan Gauntlets (Heavy armor) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80203" count="1" /> <!-- Enhanced Leviathan Gloves (Robe) -->
 	</item>
 	<item>
-		<ingredient id="80226" count="1" /> <!-- Dark Leviathan Leather Armor -->
-		<ingredient id="57" count="1800000000" /> <!-- Adena -->
-		<production id="80221" count="1" /> <!-- Dark Leviathan Breastplate -->
+		<ingredient id="80193" count="1" /> <!-- Enhanced Leviathan Boots (Heavy armor) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80204" count="1" /> <!-- Enhanced Leviathan Shoes (Robe) -->
 	</item>
 	<item>
-		<ingredient id="80227" count="1" /> <!-- Dark Leviathan Leather Leggings -->
-		<ingredient id="57" count="1200000000" /> <!-- Adena -->
-		<production id="80222" count="1" /> <!-- Dark Leviathan Gaiters -->
+		<ingredient id="80196" count="1" /> <!-- Enhanced Leviathan Leather Armor (Light armor) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80201" count="1" /> <!-- Enhanced Leviathan Tunic (Robe) -->
 	</item>
 	<item>
-		<ingredient id="80231" count="1" /> <!-- Dark Leviathan Tunic -->
-		<ingredient id="57" count="1800000000" /> <!-- Adena -->
-		<production id="80221" count="1" /> <!-- Dark Leviathan Breastplate -->
+		<ingredient id="80197" count="1" /> <!-- Enhanced Leviathan Leather Leggings (Light armor) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80202" count="1" /> <!-- Enhanced Leviathan Stockings (Robe) -->
 	</item>
 	<item>
-		<ingredient id="80232" count="1" /> <!-- Dark Leviathan Stockings -->
-		<ingredient id="57" count="1200000000" /> <!-- Adena -->
-		<production id="80222" count="1" /> <!-- Dark Leviathan Gaiters -->
+		<ingredient id="80195" count="1" /> <!-- Enhanced Leviathan Leather Helmet (Light armor) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80200" count="1" /> <!-- Enhanced Leviathan Circlet (Robe) -->
 	</item>
 	<item>
-		<ingredient id="80221" count="1" /> <!-- Dark Leviathan Breastplate -->
-		<ingredient id="57" count="1800000000" /> <!-- Adena -->
-		<production id="80226" count="1" /> <!-- Dark Leviathan Leather Armor -->
+		<ingredient id="80198" count="1" /> <!-- Enhanced Leviathan Leather Gloves (Light armor) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80203" count="1" /> <!-- Enhanced Leviathan Gloves (Robe) -->
 	</item>
 	<item>
-		<ingredient id="80222" count="1" /> <!-- Dark Leviathan Gaiters -->
-		<ingredient id="57" count="1200000000" /> <!-- Adena -->
-		<production id="80227" count="1" /> <!-- Dark Leviathan Leather Leggings -->
+		<ingredient id="80199" count="1" /> <!-- Enhanced Leviathan Leather Boots (Light armor) -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80204" count="1" /> <!-- Enhanced Leviathan Shoes (Robe) -->
 	</item>
 	<item>
-		<ingredient id="80231" count="1" /> <!-- Dark Leviathan Tunic -->
-		<ingredient id="57" count="1800000000" /> <!-- Adena -->
-		<production id="80226" count="1" /> <!-- Dark Leviathan Leather Armor -->
+		<ingredient id="80211" count="1" /> <!-- Bloody Leviathan Leather Armor (Light armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80206" count="1" /> <!-- Bloody Leviathan Breastplate (Heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="80232" count="1" /> <!-- Dark Leviathan Stockings -->
-		<ingredient id="57" count="1200000000" /> <!-- Adena -->
-		<production id="80227" count="1" /> <!-- Dark Leviathan Leather Leggings -->
+		<ingredient id="80212" count="1" /> <!-- Bloody Leviathan Leather Leggings (Light armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80207" count="1" /> <!-- Bloody Leviathan Gaiters (Heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="80221" count="1" /> <!-- Dark Leviathan Breastplate -->
-		<ingredient id="57" count="1800000000" /> <!-- Adena -->
-		<production id="80231" count="1" /> <!-- Dark Leviathan Tunic -->
+		<ingredient id="80210" count="1" /> <!-- Bloody Leviathan Leather Helmet (Light armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80205" count="1" /> <!-- Bloody Leviathan Helmet (Heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="80222" count="1" /> <!-- Dark Leviathan Gaiters -->
-		<ingredient id="57" count="1200000000" /> <!-- Adena -->
-		<production id="80232" count="1" /> <!-- Dark Leviathan Stockings -->
+		<ingredient id="80213" count="1" /> <!-- Bloody Leviathan Leather Gloves (Light armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80208" count="1" /> <!-- Bloody Leviathan Gauntlets (Heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="80226" count="1" /> <!-- Dark Leviathan Leather Armor -->
-		<ingredient id="57" count="1800000000" /> <!-- Adena -->
-		<production id="80231" count="1" /> <!-- Dark Leviathan Tunic -->
+		<ingredient id="80214" count="1" /> <!-- Bloody Leviathan Leather Boots (Light armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80209" count="1" /> <!-- Bloody Leviathan Boots (Heavy armor) -->
 	</item>
 	<item>
-		<ingredient id="80227" count="1" /> <!-- Dark Leviathan Leather Leggings -->
-		<ingredient id="57" count="1200000000" /> <!-- Adena -->
-		<production id="80232" count="1" /> <!-- Dark Leviathan Stockings -->
+		<ingredient id="80216" count="1" /> <!-- Bloody Leviathan Tunic (Robe) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80206" count="1" /> <!-- Bloody Leviathan Breastplate (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80217" count="1" /> <!-- Bloody Leviathan Stockings (Robe) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80207" count="1" /> <!-- Bloody Leviathan Gaiters (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80215" count="1" /> <!-- Bloody Leviathan Circlet (Robe) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80205" count="1" /> <!-- Bloody Leviathan Helmet (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80218" count="1" /> <!-- Bloody Leviathan Gloves (Robe) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80208" count="1" /> <!-- Bloody Leviathan Gauntlets (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80219" count="1" /> <!-- Bloody Leviathan Shoes (Robe) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80209" count="1" /> <!-- Bloody Leviathan Boots (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80206" count="1" /> <!-- Bloody Leviathan Breastplate (Heavy armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80211" count="1" /> <!-- Bloody Leviathan Leather Armor (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80207" count="1" /> <!-- Bloody Leviathan Gaiters (Heavy armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80212" count="1" /> <!-- Bloody Leviathan Leather Leggings (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80205" count="1" /> <!-- Bloody Leviathan Helmet (Heavy armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80210" count="1" /> <!-- Bloody Leviathan Leather Helmet (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80208" count="1" /> <!-- Bloody Leviathan Gauntlets (Heavy armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80213" count="1" /> <!-- Bloody Leviathan Leather Gloves (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80209" count="1" /> <!-- Bloody Leviathan Boots (Heavy armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80214" count="1" /> <!-- Bloody Leviathan Leather Boots (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80216" count="1" /> <!-- Bloody Leviathan Tunic (Robe) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80211" count="1" /> <!-- Bloody Leviathan Leather Armor (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80217" count="1" /> <!-- Bloody Leviathan Stockings (Robe) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80212" count="1" /> <!-- Bloody Leviathan Leather Leggings (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80215" count="1" /> <!-- Bloody Leviathan Circlet (Robe) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80210" count="1" /> <!-- Bloody Leviathan Leather Helmet (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80218" count="1" /> <!-- Bloody Leviathan Gloves (Robe) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80213" count="1" /> <!-- Bloody Leviathan Leather Gloves (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80219" count="1" /> <!-- Bloody Leviathan Shoes (Robe) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80214" count="1" /> <!-- Bloody Leviathan Leather Boots (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80206" count="1" /> <!-- Bloody Leviathan Breastplate (Heavy armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80216" count="1" /> <!-- Bloody Leviathan Tunic (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80207" count="1" /> <!-- Bloody Leviathan Gaiters (Heavy armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80217" count="1" /> <!-- Bloody Leviathan Stockings (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80205" count="1" /> <!-- Bloody Leviathan Helmet (Heavy armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80215" count="1" /> <!-- Bloody Leviathan Circlet (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80208" count="1" /> <!-- Bloody Leviathan Gauntlets (Heavy armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80218" count="1" /> <!-- Bloody Leviathan Gloves (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80209" count="1" /> <!-- Bloody Leviathan Boots (Heavy armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80219" count="1" /> <!-- Bloody Leviathan Shoes (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80211" count="1" /> <!-- Bloody Leviathan Leather Armor (Light armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80216" count="1" /> <!-- Bloody Leviathan Tunic (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80212" count="1" /> <!-- Bloody Leviathan Leather Leggings (Light armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80217" count="1" /> <!-- Bloody Leviathan Stockings (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80210" count="1" /> <!-- Bloody Leviathan Leather Helmet (Light armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80215" count="1" /> <!-- Bloody Leviathan Circlet (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80213" count="1" /> <!-- Bloody Leviathan Leather Gloves (Light armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80218" count="1" /> <!-- Bloody Leviathan Gloves (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80214" count="1" /> <!-- Bloody Leviathan Leather Boots (Light armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80219" count="1" /> <!-- Bloody Leviathan Shoes (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80226" count="1" /> <!-- Dark Leviathan Leather Armor (Light armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80221" count="1" /> <!-- Dark Leviathan Breastplate (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80227" count="1" /> <!-- Dark Leviathan Leather Leggings (Light armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80222" count="1" /> <!-- Dark Leviathan Gaiters (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80225" count="1" /> <!-- Dark Leviathan Leather Helmet (Light armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80220" count="1" /> <!-- Dark Leviathan Helmet (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80228" count="1" /> <!-- Dark Leviathan Leather Gloves (Light armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80223" count="1" /> <!-- Dark Leviathan Gauntlets (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80229" count="1" /> <!-- Dark Leviathan Leather Boots (Light armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80224" count="1" /> <!-- Dark Leviathan Boots (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80231" count="1" /> <!-- Dark Leviathan Tunic (Robe) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80221" count="1" /> <!-- Dark Leviathan Breastplate (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80232" count="1" /> <!-- Dark Leviathan Stockings (Robe) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80222" count="1" /> <!-- Dark Leviathan Gaiters (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80230" count="1" /> <!-- Dark Leviathan Circlet (Robe) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80220" count="1" /> <!-- Dark Leviathan Helmet (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80233" count="1" /> <!-- Dark Leviathan Gloves (Robe) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80223" count="1" /> <!-- Dark Leviathan Gauntlets (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80234" count="1" /> <!-- Dark Leviathan Shoes (Robe) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80224" count="1" /> <!-- Dark Leviathan Boots (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80221" count="1" /> <!-- Dark Leviathan Breastplate (Heavy armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80226" count="1" /> <!-- Dark Leviathan Leather Armor (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80222" count="1" /> <!-- Dark Leviathan Gaiters (Heavy armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80227" count="1" /> <!-- Dark Leviathan Leather Leggings (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80220" count="1" /> <!-- Dark Leviathan Helmet (Heavy armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80225" count="1" /> <!-- Dark Leviathan Leather Helmet (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80223" count="1" /> <!-- Dark Leviathan Gauntlets (Heavy armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80228" count="1" /> <!-- Dark Leviathan Leather Gloves (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80224" count="1" /> <!-- Dark Leviathan Boots (Heavy armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80229" count="1" /> <!-- Dark Leviathan Leather Boots (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80231" count="1" /> <!-- Dark Leviathan Tunic (Robe) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80226" count="1" /> <!-- Dark Leviathan Leather Armor (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80232" count="1" /> <!-- Dark Leviathan Stockings (Robe) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80227" count="1" /> <!-- Dark Leviathan Leather Leggings (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80230" count="1" /> <!-- Dark Leviathan Circlet (Robe) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80225" count="1" /> <!-- Dark Leviathan Leather Helmet (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80233" count="1" /> <!-- Dark Leviathan Gloves (Robe) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80228" count="1" /> <!-- Dark Leviathan Leather Gloves (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80234" count="1" /> <!-- Dark Leviathan Shoes (Robe) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80229" count="1" /> <!-- Dark Leviathan Leather Boots (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80221" count="1" /> <!-- Dark Leviathan Breastplate (Heavy armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80231" count="1" /> <!-- Dark Leviathan Tunic (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80222" count="1" /> <!-- Dark Leviathan Gaiters (Heavy armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80232" count="1" /> <!-- Dark Leviathan Stockings (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80220" count="1" /> <!-- Dark Leviathan Helmet (Heavy armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80230" count="1" /> <!-- Dark Leviathan Circlet (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80223" count="1" /> <!-- Dark Leviathan Gauntlets (Heavy armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80233" count="1" /> <!-- Dark Leviathan Gloves (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80224" count="1" /> <!-- Dark Leviathan Boots (Heavy armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80234" count="1" /> <!-- Dark Leviathan Shoes (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80226" count="1" /> <!-- Dark Leviathan Leather Armor (Light armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80231" count="1" /> <!-- Dark Leviathan Tunic (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80227" count="1" /> <!-- Dark Leviathan Leather Leggings (Light armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80232" count="1" /> <!-- Dark Leviathan Stockings (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80225" count="1" /> <!-- Dark Leviathan Leather Helmet (Light armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80230" count="1" /> <!-- Dark Leviathan Circlet (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80228" count="1" /> <!-- Dark Leviathan Leather Gloves (Light armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80233" count="1" /> <!-- Dark Leviathan Gloves (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80229" count="1" /> <!-- Dark Leviathan Leather Boots (Light armor) -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="80234" count="1" /> <!-- Dark Leviathan Shoes (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80241" count="1" /> <!-- Supreme Leviathan Leather Armor (Light armor) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80236" count="1" /> <!-- Supreme Leviathan Breastplate (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80242" count="1" /> <!-- Supreme Leviathan Leather Leggings (Light armor) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80237" count="1" /> <!-- Supreme Leviathan Gaiters (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80240" count="1" /> <!-- Supreme Leviathan Leather Helmet (Light armor) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80235" count="1" /> <!-- Supreme Leviathan Helmet (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80243" count="1" /> <!-- Supreme Leviathan Leather Gloves (Light armor) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80238" count="1" /> <!-- Supreme Leviathan Gauntlets (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80244" count="1" /> <!-- Supreme Leviathan Leather Boots (Light armor) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80239" count="1" /> <!-- Supreme Leviathan Boots (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80246" count="1" /> <!-- Supreme Leviathan Tunic (Robe) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80236" count="1" /> <!-- Supreme Leviathan Breastplate (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80247" count="1" /> <!-- Supreme Leviathan Stockings (Robe) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80237" count="1" /> <!-- Supreme Leviathan Gaiters (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80245" count="1" /> <!-- Supreme Leviathan Circlet (Robe) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80235" count="1" /> <!-- Supreme Leviathan Helmet (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80248" count="1" /> <!-- Supreme Leviathan Gloves (Robe) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80238" count="1" /> <!-- Supreme Leviathan Gauntlets (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80249" count="1" /> <!-- Supreme Leviathan Shoes (Robe) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80239" count="1" /> <!-- Supreme Leviathan Boots (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="80236" count="1" /> <!-- Supreme Leviathan Breastplate (Heavy armor) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80241" count="1" /> <!-- Supreme Leviathan Leather Armor (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80237" count="1" /> <!-- Supreme Leviathan Gaiters (Heavy armor) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80242" count="1" /> <!-- Supreme Leviathan Leather Leggings (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80235" count="1" /> <!-- Supreme Leviathan Helmet (Heavy armor) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80240" count="1" /> <!-- Supreme Leviathan Leather Helmet (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80238" count="1" /> <!-- Supreme Leviathan Gauntlets (Heavy armor) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80243" count="1" /> <!-- Supreme Leviathan Leather Gloves (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80239" count="1" /> <!-- Supreme Leviathan Boots (Heavy armor) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80244" count="1" /> <!-- Supreme Leviathan Leather Boots (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80246" count="1" /> <!-- Supreme Leviathan Tunic (Robe) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80241" count="1" /> <!-- Supreme Leviathan Leather Armor (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80247" count="1" /> <!-- Supreme Leviathan Stockings (Robe) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80242" count="1" /> <!-- Supreme Leviathan Leather Leggings (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80245" count="1" /> <!-- Supreme Leviathan Circlet (Robe) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80240" count="1" /> <!-- Supreme Leviathan Leather Helmet (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80248" count="1" /> <!-- Supreme Leviathan Gloves (Robe) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80243" count="1" /> <!-- Supreme Leviathan Leather Gloves (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80249" count="1" /> <!-- Supreme Leviathan Shoes (Robe) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80244" count="1" /> <!-- Supreme Leviathan Leather Boots (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="80236" count="1" /> <!-- Supreme Leviathan Breastplate (Heavy armor) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80246" count="1" /> <!-- Supreme Leviathan Tunic (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80237" count="1" /> <!-- Supreme Leviathan Gaiters (Heavy armor) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80247" count="1" /> <!-- Supreme Leviathan Stockings (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80235" count="1" /> <!-- Supreme Leviathan Helmet (Heavy armor) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80245" count="1" /> <!-- Supreme Leviathan Circlet (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80238" count="1" /> <!-- Supreme Leviathan Gauntlets (Heavy armor) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80248" count="1" /> <!-- Supreme Leviathan Gloves (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80239" count="1" /> <!-- Supreme Leviathan Boots (Heavy armor) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80249" count="1" /> <!-- Supreme Leviathan Shoes (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80241" count="1" /> <!-- Supreme Leviathan Leather Armor (Light armor) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80246" count="1" /> <!-- Supreme Leviathan Tunic (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80242" count="1" /> <!-- Supreme Leviathan Leather Leggings (Light armor) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80247" count="1" /> <!-- Supreme Leviathan Stockings (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80240" count="1" /> <!-- Supreme Leviathan Leather Helmet (Light armor) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80245" count="1" /> <!-- Supreme Leviathan Circlet (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80243" count="1" /> <!-- Supreme Leviathan Leather Gloves (Light armor) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80248" count="1" /> <!-- Supreme Leviathan Gloves (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80244" count="1" /> <!-- Supreme Leviathan Leather Boots (Light armor) -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="80249" count="1" /> <!-- Supreme Leviathan Shoes (Robe) -->
+	</item>
+	<item>
+		<ingredient id="80319" count="1" /> <!-- Enhanced Leviathan Sigil -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80194" count="1" /> <!-- Enhanced Leviathan Shield -->
+	</item>
+	<item>
+		<ingredient id="82809" count="1" /> <!-- Dark Leviathan Sigil -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="82808" count="1" /> <!-- Dark Leviathan Shield -->
+	</item>
+	<item>
+		<ingredient id="82811" count="1" /> <!-- Bloody Leviathan Sigil -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="82810" count="1" /> <!-- Bloody Leviathan Shield -->
+	</item>
+	<item>
+		<ingredient id="82813" count="1" /> <!-- Supreme Leviathan Sigil -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="82812" count="1" /> <!-- Supreme Leviathan Shield -->
+	</item>
+	<item>
+		<ingredient id="80194" count="1" /> <!-- Enhanced Leviathan Shield -->
+		<ingredient id="57" count="335785800" /> <!-- Adena -->
+		<production id="80319" count="1" /> <!-- Enhanced Leviathan Sigil -->
+	</item>
+	<item>
+		<ingredient id="82808" count="1" /> <!-- Dark Leviathan Shield -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="82809" count="1" /> <!-- Dark Leviathan Sigil -->
+	</item>
+	<item>
+		<ingredient id="82810" count="1" /> <!-- Bloody Leviathan Shield -->
+		<ingredient id="57" count="546058800" /> <!-- Adena -->
+		<production id="82811" count="1" /> <!-- Bloody Leviathan Sigil -->
+	</item>
+	<item>
+		<ingredient id="82812" count="1" /> <!-- Supreme Leviathan Shield -->
+		<ingredient id="57" count="766878000" /> <!-- Adena -->
+		<production id="82813" count="1" /> <!-- Supreme Leviathan Sigil -->
 	</item>
 </list>

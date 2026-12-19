@@ -5,12 +5,12 @@
 	</npcs>
 	<item>
 		<ingredient id="37717" count="1" /> <!-- Talisman of Seven Signs -->
-		<ingredient id="57" count="1000000000" /> <!-- Adena -->
+		<ingredient id="57" count="500000000" /> <!-- Adena -->
 		<production id="39573" count="1" /> <!-- Sealed Talisman of Insanity -->
 	</item>
 	<item>
 		<ingredient id="39573" count="1" /> <!-- Sealed Talisman of Insanity -->
-		<ingredient id="57" count="1000000000" /> <!-- Adena -->
+		<ingredient id="57" count="500000000" /> <!-- Adena -->
 		<production id="37717" count="1" /> <!-- Talisman of Seven Signs -->
 	</item>
 </list>

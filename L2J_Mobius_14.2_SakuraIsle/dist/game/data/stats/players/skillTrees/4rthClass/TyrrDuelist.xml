@@ -602,7 +602,7 @@
 		
 		<!-- Orc Village -->
 		<skill skillName="Power of Eternity" skillId="31389" skillLevel="1" getLevel="120" levelUpSp="436393">
-			<item id="81453" count="2" /> <!-- Enhanced Rune Stone -->
+			<item id="81453,82356" count="2" /> <!-- Enhanced Rune Stone -->
 		</skill>
 		<skill skillName="Accuracy Bonus" skillId="62204" skillLevel="1" getLevel="85" autoGet="true" />
 		<skill skillName="Accuracy Bonus" skillId="62204" skillLevel="2" getLevel="120" autoGet="true" />

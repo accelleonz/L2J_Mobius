@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list maintainEnchantment="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<npcs>
+		<npc>34214</npc> <!-- Blue -->
+	</npcs>
+	<item>
+		<ingredient id="82729" count="1" /> <!-- Eraton's Dye Lv. 5 (M. Atk.) (INT +6, WIT +7, CHA +6) -->
+		<ingredient id="57" count="19200000000" /> <!-- Adena -->
+		<production id="82689" count="1" /> <!-- Eraton's Dye Lv. 5 (P. Atk.) (STR +6, DEX +7, CHA +6) -->
+	</item>
+	<item>
+		<ingredient id="82734" count="1" /> <!-- Eraton's Dye Lv. 10 (M. Atk.) (INT +10, WIT +10, CHA +10) -->
+		<ingredient id="57" count="38400000000" /> <!-- Adena -->
+		<production id="82694" count="1" /> <!-- Eraton's Dye Lv. 10 (P. Atk.) (STR +10, DEX +10, CHA +10) -->
+	</item>
+	<item>
+		<ingredient id="82739" count="1" /> <!-- Eraton's Dye Lv. 5 (M. Critical Damage) (INT +6, WIT +7, CHA +6) -->
+		<ingredient id="57" count="19200000000" /> <!-- Adena -->
+		<production id="82699" count="1" /> <!-- Eraton's Dye Lv. 5 (Critical Damage for Basic Attacks) (STR +6, DEX +7, CHA +6) -->
+	</item>
+	<item>
+		<ingredient id="82744" count="1" /> <!-- Eraton's Dye Lv. 10 (M. Critical Damage) (INT +10, WIT +10, CHA +10) -->
+		<ingredient id="57" count="38400000000" /> <!-- Adena -->
+		<production id="82704" count="1" /> <!-- Eraton's Dye Lv. 10 (Critical Damage for Basic Attacks) (STR +10, DEX +10, CHA +10) -->
+	</item>
+	<item>
+		<ingredient id="82709" count="1" /> <!-- Eraton's Dye Lv. 5 (P. Skill Critical Damage) (STR +6, DEX +7, CHA +6) -->
+		<ingredient id="57" count="19200000000" /> <!-- Adena -->
+		<production id="82699" count="1" /> <!-- Eraton's Dye Lv. 5 (Critical Damage for Basic Attacks) (STR +6, DEX +7, CHA +6) -->
+	</item>
+	<item>
+		<ingredient id="82714" count="1" /> <!-- Eraton's Dye Lv. 10 (P. Skill Critical Damage) (STR +10, DEX +10, CHA +10) -->
+		<ingredient id="57" count="38400000000" /> <!-- Adena -->
+		<production id="82704" count="1" /> <!-- Eraton's Dye Lv. 10 (Critical Damage for Basic Attacks) (STR +10, DEX +10, CHA +10) -->
+	</item>
+	<item>
+		<ingredient id="82699" count="1" /> <!-- Eraton's Dye Lv. 5 (Critical Damage for Basic Attacks) (STR +6, DEX +7, CHA +6) -->
+		<ingredient id="57" count="19200000000" /> <!-- Adena -->
+		<production id="82709" count="1" /> <!-- Eraton's Dye Lv. 5 (P. Skill Critical Damage) (STR +6, DEX +7, CHA +6) -->
+	</item>
+	<item>
+		<ingredient id="82704" count="1" /> <!-- Eraton's Dye Lv. 10 (Critical Damage for Basic Attacks) (STR +10, DEX +10, CHA +10) -->
+		<ingredient id="57" count="38400000000" /> <!-- Adena -->
+		<production id="82714" count="1" /> <!-- Eraton's Dye Lv. 10 (P. Skill Critical Damage) (STR +10, DEX +10, CHA +10) -->
+	</item>
+	<item>
+		<ingredient id="82739" count="1" /> <!-- Eraton's Dye Lv. 5 (M. Critical Damage) (INT +6, WIT +7, CHA +6) -->
+		<ingredient id="57" count="19200000000" /> <!-- Adena -->
+		<production id="82709" count="1" /> <!-- Eraton's Dye Lv. 5 (P. Skill Critical Damage) (STR +6, DEX +7, CHA +6) -->
+	</item>
+	<item>
+		<ingredient id="82744" count="1" /> <!-- Eraton's Dye Lv. 10 (M. Critical Damage) (INT +10, WIT +10, CHA +10) -->
+		<ingredient id="57" count="38400000000" /> <!-- Adena -->
+		<production id="82714" count="1" /> <!-- Eraton's Dye Lv. 10 (P. Skill Critical Damage) (STR +10, DEX +10, CHA +10) -->
+	</item>
+	<item>
+		<ingredient id="83594" count="1" /> <!-- Eraton's Dye Lv. 5 (Basic Attack Power) (STR +6, DEX +7, CHA +6) -->
+		<ingredient id="57" count="19200000000" /> <!-- Adena -->
+		<production id="82719" count="1" /> <!-- Eraton's Dye Lv. 5 (P. Skill Power) (STR +6, DEX +7, CHA +6) -->
+	</item>
+	<item>
+		<ingredient id="83599" count="1" /> <!-- Eraton's Dye Lv. 10 (Basic Attack Power) (STR +10, DEX +10, CHA +10) -->
+		<ingredient id="57" count="38400000000" /> <!-- Adena -->
+		<production id="82724" count="1" /> <!-- Eraton's Dye Lv. 10 (P. Skill Power) (STR +10, DEX +10, CHA +10) -->
+	</item>
+	<item>
+		<ingredient id="82749" count="1" /> <!-- Eraton's Dye Lv. 5 (M. Skill Power) (INT +6, WIT +7, CHA +6) -->
+		<ingredient id="57" count="19200000000" /> <!-- Adena -->
+		<production id="82719" count="1" /> <!-- Eraton's Dye Lv. 5 (P. Skill Power) (STR +6, DEX +7, CHA +6) -->
+	</item>
+	<item>
+		<ingredient id="82754" count="1" /> <!-- Eraton's Dye Lv. 10 (M. Skill Power) (INT +10, WIT +10, CHA +10) -->
+		<ingredient id="57" count="38400000000" /> <!-- Adena -->
+		<production id="82724" count="1" /> <!-- Eraton's Dye Lv. 10 (P. Skill Power) (STR +10, DEX +10, CHA +10) -->
+	</item>
+	<item>
+		<ingredient id="82689" count="1" /> <!-- Eraton's Dye Lv. 5 (P. Atk.) (STR +6, DEX +7, CHA +6) -->
+		<ingredient id="57" count="19200000000" /> <!-- Adena -->
+		<production id="82729" count="1" /> <!-- Eraton's Dye Lv. 5 (M. Atk.) (INT +6, WIT +7, CHA +6) -->
+	</item>
+	<item>
+		<ingredient id="82694" count="1" /> <!-- Eraton's Dye Lv. 10 (P. Atk.) (STR +10, DEX +10, CHA +10) -->
+		<ingredient id="57" count="38400000000" /> <!-- Adena -->
+		<production id="82734" count="1" /> <!-- Eraton's Dye Lv. 10 (M. Atk.) (INT +10, WIT +10, CHA +10) -->
+	</item>
+	<item>
+		<ingredient id="82709" count="1" /> <!-- Eraton's Dye Lv. 5 (P. Skill Critical Damage) (STR +6, DEX +7, CHA +6) -->
+		<ingredient id="57" count="19200000000" /> <!-- Adena -->
+		<production id="82739" count="1" /> <!-- Eraton's Dye Lv. 5 (M. Critical Damage) (INT +6, WIT +7, CHA +6) -->
+	</item>
+	<item>
+		<ingredient id="82714" count="1" /> <!-- Eraton's Dye Lv. 10 (P. Skill Critical Damage) (STR +10, DEX +10, CHA +10) -->
+		<ingredient id="57" count="38400000000" /> <!-- Adena -->
+		<production id="82744" count="1" /> <!-- Eraton's Dye Lv. 10 (M. Critical Damage) (INT +10, WIT +10, CHA +10) -->
+	</item>
+	<item>
+		<ingredient id="82699" count="1" /> <!-- Eraton's Dye Lv. 5 (Critical Damage for Basic Attacks) (STR +6, DEX +7, CHA +6) -->
+		<ingredient id="57" count="19200000000" /> <!-- Adena -->
+		<production id="82739" count="1" /> <!-- Eraton's Dye Lv. 5 (M. Critical Damage) (INT +6, WIT +7, CHA +6) -->
+	</item>
+	<item>
+		<ingredient id="82704" count="1" /> <!-- Eraton's Dye Lv. 10 (Critical Damage for Basic Attacks) (STR +10, DEX +10, CHA +10) -->
+		<ingredient id="57" count="38400000000" /> <!-- Adena -->
+		<production id="82744" count="1" /> <!-- Eraton's Dye Lv. 10 (M. Critical Damage) (INT +10, WIT +10, CHA +10) -->
+	</item>
+	<item>
+		<ingredient id="83594" count="1" /> <!-- Eraton's Dye Lv. 5 (Basic Attack Power) (STR +6, DEX +7, CHA +6) -->
+		<ingredient id="57" count="19200000000" /> <!-- Adena -->
+		<production id="82749" count="1" /> <!-- Eraton's Dye Lv. 5 (M. Skill Power) (INT +6, WIT +7, CHA +6) -->
+	</item>
+	<item>
+		<ingredient id="83599" count="1" /> <!-- Eraton's Dye Lv. 10 (Basic Attack Power) (STR +10, DEX +10, CHA +10) -->
+		<ingredient id="57" count="38400000000" /> <!-- Adena -->
+		<production id="82754" count="1" /> <!-- Eraton's Dye Lv. 10 (M. Skill Power) (INT +10, WIT +10, CHA +10) -->
+	</item>
+	<item>
+		<ingredient id="82719" count="1" /> <!-- Eraton's Dye Lv. 5 (P. Skill Power) (STR +6, DEX +7, CHA +6) -->
+		<ingredient id="57" count="19200000000" /> <!-- Adena -->
+		<production id="82749" count="1" /> <!-- Eraton's Dye Lv. 5 (M. Skill Power) (INT +6, WIT +7, CHA +6) -->
+	</item>
+	<item>
+		<ingredient id="82724" count="1" /> <!-- Eraton's Dye Lv. 10 (P. Skill Power) (STR +10, DEX +10, CHA +10) -->
+		<ingredient id="57" count="38400000000" /> <!-- Adena -->
+		<production id="82754" count="1" /> <!-- Eraton's Dye Lv. 10 (M. Skill Power) (INT +10, WIT +10, CHA +10) -->
+	</item>
+	<item>
+		<ingredient id="82749" count="1" /> <!-- Eraton's Dye Lv. 5 (M. Skill Power) (INT +6, WIT +7, CHA +6) -->
+		<ingredient id="57" count="19200000000" /> <!-- Adena -->
+		<production id="83594" count="1" /> <!-- Eraton's Dye Lv. 5 (Basic Attack Power) (STR +6, DEX +7, CHA +6) -->
+	</item>
+	<item>
+		<ingredient id="82754" count="1" /> <!-- Eraton's Dye Lv. 10 (M. Skill Power) (INT +10, WIT +10, CHA +10) -->
+		<ingredient id="57" count="38400000000" /> <!-- Adena -->
+		<production id="83599" count="1" /> <!-- Eraton's Dye Lv. 10 (Basic Attack Power) (STR +10, DEX +10, CHA +10) -->
+	</item>
+	<item>
+		<ingredient id="82719" count="1" /> <!-- Eraton's Dye Lv. 5 (P. Skill Power) (STR +6, DEX +7, CHA +6) -->
+		<ingredient id="57" count="19200000000" /> <!-- Adena -->
+		<production id="83594" count="1" /> <!-- Eraton's Dye Lv. 5 (Basic Attack Power) (STR +6, DEX +7, CHA +6) -->
+	</item>
+	<item>
+		<ingredient id="82724" count="1" /> <!-- Eraton's Dye Lv. 10 (P. Skill Power) (STR +10, DEX +10, CHA +10) -->
+		<ingredient id="57" count="38400000000" /> <!-- Adena -->
+		<production id="83599" count="1" /> <!-- Eraton's Dye Lv. 10 (Basic Attack Power) (STR +10, DEX +10, CHA +10) -->
+	</item>
+</list>

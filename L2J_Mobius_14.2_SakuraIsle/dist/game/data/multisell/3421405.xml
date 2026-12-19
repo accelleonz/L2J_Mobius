@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list maintainEnchantment="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<npcs>
+		<npc>34214</npc> <!-- Blue -->
+	</npcs>
+	<item>
+		<ingredient id="82871" count="1" /> <!-- Antharas Shaper (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82872" count="1" /> <!-- Antharas Slasher (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82873" count="1" /> <!-- Antharas Thrower (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82874" count="1" /> <!-- Antharas Buster (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82875" count="1" /> <!-- Antharas Cutter (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82876" count="1" /> <!-- Antharas Stormer (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82877" count="1" /> <!-- Antharas Fighter (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82878" count="1" /> <!-- Antharas Avenger (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82879" count="1" /> <!-- Antharas Dual Blunt Weapons (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82880" count="1" /> <!-- Antharas Dual Swords (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82881" count="1" /> <!-- Valakas Shaper (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82882" count="1" /> <!-- Valakas Cutter (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82883" count="1" /> <!-- Valakas Slasher (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82884" count="1" /> <!-- Valakas Thrower (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82885" count="1" /> <!-- Valakas Buster (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82886" count="1" /> <!-- Valakas Caster (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82887" count="1" /> <!-- Valakas Retributer (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82888" count="1" /> <!-- Lindvior Shaper (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82889" count="1" /> <!-- Lindvior Thrower (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82890" count="1" /> <!-- Lindvior Slasher (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82891" count="1" /> <!-- Lindvior Caster (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82892" count="1" /> <!-- Lindvior Cutter (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82893" count="1" /> <!-- Lindvior Guardian (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82894" count="1" /> <!-- Lindvior Dual Daggers (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82895" count="1" /> <!-- Fafurion Avenger (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82896" count="1" /> <!-- Fafurion Fighter (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82897" count="1" /> <!-- Fafurion Stormer (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82898" count="1" /> <!-- Fafurion Retributer (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82899" count="1" /> <!-- Fafurion Dual Blunt Weapons (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82900" count="1" /> <!-- Fafurion Dual Swords (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+	<item>
+		<ingredient id="82901" count="1" /> <!-- Fafurion Dual Daggers (Lv. 4) -->
+		<ingredient id="48472" count="220000" /> <!-- Einhasad's Golden Coin -->
+		<production id="82981" count="1" /> <!-- Dragon Weapon Pack (Lv. 4) (Event) -->
+	</item>
+</list>

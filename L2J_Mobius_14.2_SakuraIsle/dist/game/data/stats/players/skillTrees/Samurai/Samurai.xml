@@ -48,7 +48,7 @@
 			<item id="81887,39738" count="64" /> <!-- Rune Stone -->
 		</skill>
 		<skill skillName="Battojutsu" skillId="31538" skillLevel="1" getLevel="110" levelUpSp="436393">
-			<item id="81453" count="2" /> <!-- Enhanced Rune Stone -->
+			<item id="81453,82356" count="2" /> <!-- Enhanced Rune Stone -->
 		</skill>
 		<skill skillName="Furinkazan" skillId="31539" skillLevel="2" getLevel="85" />
 		<skill skillName="Furinkazan" skillId="31539" skillLevel="3" getLevel="102" levelUpSp="25372" />
@@ -80,13 +80,13 @@
 			<item id="81887,39738" count="32" /> <!-- Rune Stone -->
 		</skill>
 		<skill skillName="Omen" skillId="31544" skillLevel="1" getLevel="110" levelUpSp="436393">
-			<item id="81453" count="1" /> <!-- Enhanced Rune Stone -->
+			<item id="81453,82356" count="1" /> <!-- Enhanced Rune Stone -->
 		</skill>
 		<skill skillName="Omen" skillId="31544" skillLevel="2" getLevel="115" levelUpSp="436393">
-			<item id="81453" count="1" /> <!-- Enhanced Rune Stone -->
+			<item id="81453,82356" count="1" /> <!-- Enhanced Rune Stone -->
 		</skill>
 		<skill skillName="Omen" skillId="31544" skillLevel="3" getLevel="120" levelUpSp="436393">
-			<item id="81453" count="1" /> <!-- Enhanced Rune Stone -->
+			<item id="81453,82356" count="1" /> <!-- Enhanced Rune Stone -->
 		</skill>
 		<skill skillName="Eraton's Spear" skillId="30930" skillLevel="1" getLevel="115" levelUpSp="436393" autoGet="false">
 			<item id="81889" count="1" /> <!-- Eraton's Historical Book -->
@@ -206,7 +206,7 @@
 			<item id="81887,39738" count="64" /> <!-- Rune Stone -->
 		</skill>
 		<skill skillName="Self-awareness" skillId="31529" skillLevel="1" getLevel="120" levelUpSp="436393">
-			<item id="81453" count="1" /> <!-- Enhanced Rune Stone -->
+			<item id="81453,82356" count="1" /> <!-- Enhanced Rune Stone -->
 		</skill>
 	</skillTree>
 </list>

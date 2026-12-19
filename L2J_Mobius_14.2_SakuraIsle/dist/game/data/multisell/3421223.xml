@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list maintainEnchantment="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<npcs>
+		<npc>34212</npc> <!-- Black -->
+	</npcs>
+	<!-- Armor -->
+	<item>
+		<ingredient id="82842" count="1" /> <!-- Supremacy Leather Armor (Light armor) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82836" count="1" /> <!-- Supremacy Breastplate (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="82843" count="1" /> <!-- Supremacy Leather Leggings (Light armor) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82837" count="1" /> <!-- Supremacy Gaiters (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="82841" count="1" /> <!-- Supremacy Leather Helmet (Light armor) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82835" count="1" /> <!-- Supremacy Helmet (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="82844" count="1" /> <!-- Supremacy Leather Gloves (Light armor) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82838" count="1" /> <!-- Supremacy Gauntlets (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="82845" count="1" /> <!-- Supremacy Leather Boots (Light armor) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82839" count="1" /> <!-- Supremacy Boots (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="82847" count="1" /> <!-- Supremacy Tunic (Robe) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82836" count="1" /> <!-- Supremacy Breastplate (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="82848" count="1" /> <!-- Supremacy Stockings (Robe) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82837" count="1" /> <!-- Supremacy Gaiters (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="82846" count="1" /> <!-- Supremacy Circlet (Robe) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82835" count="1" /> <!-- Supremacy Helmet (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="82849" count="1" /> <!-- Supremacy Gloves (Robe) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82838" count="1" /> <!-- Supremacy Gauntlets (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="82850" count="1" /> <!-- Supremacy Shoes (Robe) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82839" count="1" /> <!-- Supremacy Boots (Heavy armor) -->
+	</item>
+	<item>
+		<ingredient id="82836" count="1" /> <!-- Supremacy Breastplate (Heavy armor) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82842" count="1" /> <!-- Supremacy Leather Armor (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="82837" count="1" /> <!-- Supremacy Gaiters (Heavy armor) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82843" count="1" /> <!-- Supremacy Leather Leggings (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="82835" count="1" /> <!-- Supremacy Helmet (Heavy armor) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82841" count="1" /> <!-- Supremacy Leather Helmet (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="82838" count="1" /> <!-- Supremacy Gauntlets (Heavy armor) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82844" count="1" /> <!-- Supremacy Leather Gloves (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="82839" count="1" /> <!-- Supremacy Boots (Heavy armor) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82845" count="1" /> <!-- Supremacy Leather Boots (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="82847" count="1" /> <!-- Supremacy Tunic (Robe) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82842" count="1" /> <!-- Supremacy Leather Armor (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="82848" count="1" /> <!-- Supremacy Stockings (Robe) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82843" count="1" /> <!-- Supremacy Leather Leggings (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="82846" count="1" /> <!-- Supremacy Circlet (Robe) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82841" count="1" /> <!-- Supremacy Leather Helmet (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="82849" count="1" /> <!-- Supremacy Gloves (Robe) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82844" count="1" /> <!-- Supremacy Leather Gloves (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="82850" count="1" /> <!-- Supremacy Shoes (Robe) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82845" count="1" /> <!-- Supremacy Leather Boots (Light armor) -->
+	</item>
+	<item>
+		<ingredient id="82836" count="1" /> <!-- Supremacy Breastplate (Heavy armor) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82847" count="1" /> <!-- Supremacy Tunic (Robe) -->
+	</item>
+	<item>
+		<ingredient id="82837" count="1" /> <!-- Supremacy Gaiters (Heavy armor) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82848" count="1" /> <!-- Supremacy Stockings (Robe) -->
+	</item>
+	<item>
+		<ingredient id="82835" count="1" /> <!-- Supremacy Helmet (Heavy armor) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82846" count="1" /> <!-- Supremacy Circlet (Robe) -->
+	</item>
+	<item>
+		<ingredient id="82838" count="1" /> <!-- Supremacy Gauntlets (Heavy armor) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82849" count="1" /> <!-- Supremacy Gloves (Robe) -->
+	</item>
+	<item>
+		<ingredient id="82839" count="1" /> <!-- Supremacy Boots (Heavy armor) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82850" count="1" /> <!-- Supremacy Shoes (Robe) -->
+	</item>
+	<item>
+		<ingredient id="82842" count="1" /> <!-- Supremacy Leather Armor (Light armor) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82847" count="1" /> <!-- Supremacy Tunic (Robe) -->
+	</item>
+	<item>
+		<ingredient id="82843" count="1" /> <!-- Supremacy Leather Leggings (Light armor) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82848" count="1" /> <!-- Supremacy Stockings (Robe) -->
+	</item>
+	<item>
+		<ingredient id="82841" count="1" /> <!-- Supremacy Leather Helmet (Light armor) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82846" count="1" /> <!-- Supremacy Circlet (Robe) -->
+	</item>
+	<item>
+		<ingredient id="82844" count="1" /> <!-- Supremacy Leather Gloves (Light armor) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82849" count="1" /> <!-- Supremacy Gloves (Robe) -->
+	</item>
+	<item>
+		<ingredient id="82845" count="1" /> <!-- Supremacy Leather Boots (Light armor) -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82850" count="1" /> <!-- Supremacy Shoes (Robe) -->
+	</item>
+	<item>
+		<ingredient id="82851" count="1" /> <!-- Supremacy Sigil -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82840" count="1" /> <!-- Supremacy Shield -->
+	</item>
+	<item>
+		<ingredient id="82840" count="1" /> <!-- Supremacy Shield -->
+		<ingredient id="57" count="1533756000" /> <!-- Adena -->
+		<production id="82851" count="1" /> <!-- Supremacy Sigil -->
+	</item>
+</list>

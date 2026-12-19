@@ -4,916 +4,6 @@
 		<npc>34212</npc> <!-- Black -->
 	</npcs>
 	<item>
-		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-	</item>
-	<item>
-		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-	</item>
-	<item>
-		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-	</item>
-	<item>
-		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-	</item>
-	<item>
-		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-	</item>
-	<item>
-		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-	</item>
-	<item>
-		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-	</item>
-	<item>
-		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-	</item>
-	<item>
-		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-	</item>
-	<item>
-		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-	</item>
-	<item>
-		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-	</item>
-	<item>
-		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-	</item>
-	<item>
-		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-	</item>
-	<item>
-		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-	</item>
-	<item>
-		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-	</item>
-	<item>
-		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-	</item>
-	<item>
-		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-	</item>
-	<item>
-		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-	</item>
-	<item>
-		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-	</item>
-	<item>
-		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-	</item>
-	<item>
-		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-	</item>
-	<item>
-		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-	</item>
-	<item>
-		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-	</item>
-	<item>
-		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-	</item>
-	<item>
-		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-	</item>
-	<item>
-		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-	</item>
-	<item>
-		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-	</item>
-	<item>
-		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-	</item>
-	<item>
-		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-	</item>
-	<item>
-		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-	</item>
-	<item>
-		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-	</item>
-	<item>
-		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-	</item>
-	<item>
-		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-	</item>
-	<item>
-		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-	</item>
-	<item>
-		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-	</item>
-	<item>
-		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-	</item>
-	<item>
-		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-	</item>
-	<item>
-		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-	</item>
-	<item>
-		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-	</item>
-	<item>
-		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-	</item>
-	<item>
-		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-	</item>
-	<item>
-		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-	</item>
-	<item>
-		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-	</item>
-	<item>
-		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-	</item>
-	<item>
-		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-	</item>
-	<item>
-		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-	</item>
-	<item>
-		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-	</item>
-	<item>
-		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-	</item>
-	<item>
-		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-	</item>
-	<item>
-		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-	</item>
-	<item>
-		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-	</item>
-	<item>
-		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-	</item>
-	<item>
-		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-	</item>
-	<item>
-		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-	</item>
-	<item>
-		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-	</item>
-	<item>
-		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-	</item>
-	<item>
-		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-	</item>
-	<item>
-		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-	</item>
-	<item>
-		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-	</item>
-	<item>
-		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-	</item>
-	<item>
-		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-	</item>
-	<item>
-		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-	</item>
-	<item>
-		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-	</item>
-	<item>
-		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-	</item>
-	<item>
-		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-	</item>
-	<item>
-		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-	</item>
-	<item>
-		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-	</item>
-	<item>
-		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-	</item>
-	<item>
-		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-	</item>
-	<item>
-		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-	</item>
-	<item>
-		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-	</item>
-	<item>
-		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-	</item>
-	<item>
-		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-	</item>
-	<item>
-		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-	</item>
-	<item>
-		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-	</item>
-	<item>
-		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-	</item>
-	<item>
-		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-	</item>
-	<item>
-		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-	</item>
-	<item>
-		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-	</item>
-	<item>
-		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-	</item>
-	<item>
-		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-	</item>
-	<item>
-		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-	</item>
-	<item>
-		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-	</item>
-	<item>
-		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-	</item>
-	<item>
-		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-	</item>
-	<item>
-		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-	</item>
-	<item>
-		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-	</item>
-	<item>
-		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-	</item>
-	<item>
-		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-	</item>
-	<item>
-		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-	</item>
-	<item>
-		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-	</item>
-	<item>
-		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-	</item>
-	<item>
-		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-	</item>
-	<item>
-		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-	</item>
-	<item>
-		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-	</item>
-	<item>
-		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-	</item>
-	<item>
-		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-	</item>
-	<item>
-		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-	</item>
-	<item>
-		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-	</item>
-	<item>
-		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-	</item>
-	<item>
-		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-	</item>
-	<item>
-		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-	</item>
-	<item>
-		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-	</item>
-	<item>
-		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-	</item>
-	<item>
-		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
-	</item>
-	<item>
-		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
-	</item>
-	<item>
-		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
-	</item>
-	<item>
-		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
-	</item>
-	<item>
-		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
-	</item>
-	<item>
-		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
-	</item>
-	<item>
-		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
-	</item>
-	<item>
-		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
-	</item>
-	<item>
-		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
-	</item>
-	<item>
-		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
-	</item>
-	<item>
-		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
-	</item>
-	<item>
-		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
-	</item>
-	<item>
-		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
-	</item>
-	<item>
-		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
-	</item>
-	<item>
-		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
-	</item>
-	<item>
-		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
-	</item>
-	<item>
-		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
-	</item>
-	<item>
-		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
-	</item>
-	<item>
-		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
-	</item>
-	<item>
-		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
-	</item>
-	<item>
-		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
-	</item>
-	<item>
-		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
-	</item>
-	<item>
-		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
-	</item>
-	<item>
-		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
-	</item>
-	<item>
-		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
-	</item>
-	<item>
-		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
-	</item>
-	<item>
-		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-	</item>
-	<item>
-		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-	</item>
-	<item>
-		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-	</item>
-	<item>
-		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-	</item>
-	<item>
-		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-	</item>
-	<item>
-		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-	</item>
-	<item>
-		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-	</item>
-	<item>
-		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-	</item>
-	<item>
-		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-	</item>
-	<item>
-		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-	</item>
-	<item>
-		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-	</item>
-	<item>
-		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-	</item>
-	<item>
-		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-	</item>
-	<item>
-		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-	</item>
-	<item>
-		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-	</item>
-	<item>
-		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-	</item>
-	<item>
-		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-	</item>
-	<item>
-		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-	</item>
-	<item>
-		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-	</item>
-	<item>
-		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-	</item>
-	<item>
-		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-	</item>
-	<item>
-		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-	</item>
-	<item>
-		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-	</item>
-	<item>
-		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-	</item>
-	<item>
-		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-	</item>
-	<item>
-		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-	</item>
-	<item>
-		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-	</item>
-	<item>
-		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-	</item>
-	<item>
-		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-	</item>
-	<item>
-		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-	</item>
-	<item>
-		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-	</item>
-	<item>
-		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-	</item>
-	<item>
-		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-	</item>
-	<item>
-		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-	</item>
-	<item>
-		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-	</item>
-	<item>
-		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-	</item>
-	<item>
-		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-	</item>
-	<item>
-		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-	</item>
-	<item>
-		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-	</item>
-	<item>
-		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-	</item>
-	<item>
-		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-	</item>
-	<item>
-		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-	</item>
-	<item>
-		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-	</item>
-	<item>
-		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-	</item>
-	<item>
-		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-	</item>
-	<item>
-		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-	</item>
-	<item>
-		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-	</item>
-	<item>
-		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-	</item>
-	<item>
-		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-	</item>
-	<item>
-		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-	</item>
-	<item>
-		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-	</item>
-	<item>
-		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
-		<ingredient id="57" count="3685896900" /> <!-- Adena -->
-		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
-	</item>
-	<item>
 		<ingredient id="80148" count="1" /> <!-- Bloody Krishna Cutter -->
 		<ingredient id="57" count="3685896900" /> <!-- Adena -->
 		<production id="80147" count="1" /> <!-- Bloody Krishna Shaper -->
@@ -1822,5 +912,915 @@
 		<ingredient id="80159" count="1" /> <!-- Bloody Krishna Dual Daggers -->
 		<ingredient id="57" count="3685896900" /> <!-- Adena -->
 		<production id="80160" count="1" /> <!-- Bloody Krishna Dual Blunt Weapons -->
+	</item>
+	<item>
+		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+	</item>
+	<item>
+		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+	</item>
+	<item>
+		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+	</item>
+	<item>
+		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+	</item>
+	<item>
+		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+	</item>
+	<item>
+		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+	</item>
+	<item>
+		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+	</item>
+	<item>
+		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+	</item>
+	<item>
+		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+	</item>
+	<item>
+		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+	</item>
+	<item>
+		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+	</item>
+	<item>
+		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+	</item>
+	<item>
+		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+	</item>
+	<item>
+		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+	</item>
+	<item>
+		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+	</item>
+	<item>
+		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+	</item>
+	<item>
+		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+	</item>
+	<item>
+		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+	</item>
+	<item>
+		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+	</item>
+	<item>
+		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+	</item>
+	<item>
+		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+	</item>
+	<item>
+		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+	</item>
+	<item>
+		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+	</item>
+	<item>
+		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+	</item>
+	<item>
+		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+	</item>
+	<item>
+		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+	</item>
+	<item>
+		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+	</item>
+	<item>
+		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+	</item>
+	<item>
+		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+	</item>
+	<item>
+		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+	</item>
+	<item>
+		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+	</item>
+	<item>
+		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+	</item>
+	<item>
+		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+	</item>
+	<item>
+		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+	</item>
+	<item>
+		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+	</item>
+	<item>
+		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+	</item>
+	<item>
+		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+	</item>
+	<item>
+		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+	</item>
+	<item>
+		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+	</item>
+	<item>
+		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+	</item>
+	<item>
+		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+	</item>
+	<item>
+		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+	</item>
+	<item>
+		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+	</item>
+	<item>
+		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+	</item>
+	<item>
+		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+	</item>
+	<item>
+		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+	</item>
+	<item>
+		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+	</item>
+	<item>
+		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+	</item>
+	<item>
+		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+	</item>
+	<item>
+		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+	</item>
+	<item>
+		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+	</item>
+	<item>
+		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+	</item>
+	<item>
+		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+	</item>
+	<item>
+		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+	</item>
+	<item>
+		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+	</item>
+	<item>
+		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+	</item>
+	<item>
+		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+	</item>
+	<item>
+		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+	</item>
+	<item>
+		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+	</item>
+	<item>
+		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+	</item>
+	<item>
+		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+	</item>
+	<item>
+		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+	</item>
+	<item>
+		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+	</item>
+	<item>
+		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+	</item>
+	<item>
+		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+	</item>
+	<item>
+		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+	</item>
+	<item>
+		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+	</item>
+	<item>
+		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+	</item>
+	<item>
+		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+	</item>
+	<item>
+		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+	</item>
+	<item>
+		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+	</item>
+	<item>
+		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+	</item>
+	<item>
+		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+	</item>
+	<item>
+		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+	</item>
+	<item>
+		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+	</item>
+	<item>
+		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+	</item>
+	<item>
+		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+	</item>
+	<item>
+		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+	</item>
+	<item>
+		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+	</item>
+	<item>
+		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+	</item>
+	<item>
+		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+	</item>
+	<item>
+		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+	</item>
+	<item>
+		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+	</item>
+	<item>
+		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+	</item>
+	<item>
+		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+	</item>
+	<item>
+		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+	</item>
+	<item>
+		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+	</item>
+	<item>
+		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+	</item>
+	<item>
+		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+	</item>
+	<item>
+		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+	</item>
+	<item>
+		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+	</item>
+	<item>
+		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+	</item>
+	<item>
+		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+	</item>
+	<item>
+		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+	</item>
+	<item>
+		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+	</item>
+	<item>
+		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+	</item>
+	<item>
+		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+	</item>
+	<item>
+		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+	</item>
+	<item>
+		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+	</item>
+	<item>
+		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+	</item>
+	<item>
+		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+	</item>
+	<item>
+		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+	</item>
+	<item>
+		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+	</item>
+	<item>
+		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+	</item>
+	<item>
+		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
+	</item>
+	<item>
+		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
+	</item>
+	<item>
+		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
+	</item>
+	<item>
+		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
+	</item>
+	<item>
+		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
+	</item>
+	<item>
+		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
+	</item>
+	<item>
+		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
+	</item>
+	<item>
+		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
+	</item>
+	<item>
+		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
+	</item>
+	<item>
+		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
+	</item>
+	<item>
+		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
+	</item>
+	<item>
+		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
+	</item>
+	<item>
+		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80169" count="1" /> <!-- Dark Krishna Buster -->
+	</item>
+	<item>
+		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
+	</item>
+	<item>
+		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
+	</item>
+	<item>
+		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
+	</item>
+	<item>
+		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
+	</item>
+	<item>
+		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
+	</item>
+	<item>
+		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
+	</item>
+	<item>
+		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
+	</item>
+	<item>
+		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
+	</item>
+	<item>
+		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
+	</item>
+	<item>
+		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
+	</item>
+	<item>
+		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
+	</item>
+	<item>
+		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
+	</item>
+	<item>
+		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80170" count="1" /> <!-- Dark Krishna Caster -->
+	</item>
+	<item>
+		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+	</item>
+	<item>
+		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+	</item>
+	<item>
+		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+	</item>
+	<item>
+		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+	</item>
+	<item>
+		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+	</item>
+	<item>
+		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+	</item>
+	<item>
+		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+	</item>
+	<item>
+		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+	</item>
+	<item>
+		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+	</item>
+	<item>
+		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+	</item>
+	<item>
+		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+	</item>
+	<item>
+		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+	</item>
+	<item>
+		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+	</item>
+	<item>
+		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+	</item>
+	<item>
+		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+	</item>
+	<item>
+		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+	</item>
+	<item>
+		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+	</item>
+	<item>
+		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+	</item>
+	<item>
+		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+	</item>
+	<item>
+		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+	</item>
+	<item>
+		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+	</item>
+	<item>
+		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+	</item>
+	<item>
+		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+	</item>
+	<item>
+		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+	</item>
+	<item>
+		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+	</item>
+	<item>
+		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+	</item>
+	<item>
+		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+	</item>
+	<item>
+		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+	</item>
+	<item>
+		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+	</item>
+	<item>
+		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+	</item>
+	<item>
+		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+	</item>
+	<item>
+		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+	</item>
+	<item>
+		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+	</item>
+	<item>
+		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+	</item>
+	<item>
+		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+	</item>
+	<item>
+		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+	</item>
+	<item>
+		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+	</item>
+	<item>
+		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+	</item>
+	<item>
+		<ingredient id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+	</item>
+	<item>
+		<ingredient id="80161" count="1" /> <!-- Dark Krishna Shaper -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+	</item>
+	<item>
+		<ingredient id="80162" count="1" /> <!-- Dark Krishna Cutter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+	</item>
+	<item>
+		<ingredient id="80163" count="1" /> <!-- Dark Krishna Slasher -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+	</item>
+	<item>
+		<ingredient id="80164" count="1" /> <!-- Dark Krishna Avenger -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+	</item>
+	<item>
+		<ingredient id="80165" count="1" /> <!-- Dark Krishna Fighter -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+	</item>
+	<item>
+		<ingredient id="80166" count="1" /> <!-- Dark Krishna Stormer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+	</item>
+	<item>
+		<ingredient id="80167" count="1" /> <!-- Dark Krishna Thrower -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+	</item>
+	<item>
+		<ingredient id="80168" count="1" /> <!-- Dark Krishna Guardian -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+	</item>
+	<item>
+		<ingredient id="80169" count="1" /> <!-- Dark Krishna Buster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+	</item>
+	<item>
+		<ingredient id="80170" count="1" /> <!-- Dark Krishna Caster -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+	</item>
+	<item>
+		<ingredient id="80171" count="1" /> <!-- Dark Krishna Retributer -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+	</item>
+	<item>
+		<ingredient id="80172" count="1" /> <!-- Dark Krishna Dual Swords -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
+	</item>
+	<item>
+		<ingredient id="80173" count="1" /> <!-- Dark Krishna Dual Daggers -->
+		<ingredient id="57" count="3685896900" /> <!-- Adena -->
+		<production id="80174" count="1" /> <!-- Dark Krishna Dual Blunt Weapons -->
 	</item>
 </list>

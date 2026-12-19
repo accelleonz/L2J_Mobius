@@ -4,253 +4,273 @@
 		<npc>34214</npc> <!-- Blue -->
 	</npcs>
 	<item>
-		<ingredient count="1" id="48957" /> <!-- Artifact - P. Atk -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48958" /> <!-- Artifact - M. Atk -->
+		<ingredient id="48957" count="1" /> <!-- Artifact - P. Atk. (Attack) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="48958" count="1" /> <!-- Artifact - M. Atk. (Attack) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48958" /> <!-- Artifact - M. Atk -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48957" /> <!-- Artifact - P. Atk -->
+		<ingredient id="48958" count="1" /> <!-- Artifact - M. Atk. (Attack) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="48957" count="1" /> <!-- Artifact - P. Atk. (Attack) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48959" /> <!-- Artifact - Atk. Spd. -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48960" /> <!-- Artifact - Casting Spd. -->
+		<ingredient id="48959" count="1" /> <!-- Artifact - Atk. Spd. (Attack) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="48960" count="1" /> <!-- Artifact - Casting Spd. (Attack) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48960" /> <!-- Artifact - Casting Spd. -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48959" /> <!-- Artifact - Atk. Spd. -->
+		<ingredient id="48960" count="1" /> <!-- Artifact - Casting Spd. (Attack) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="48959" count="1" /> <!-- Artifact - Atk. Spd. (Attack) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80647" /> <!-- Artifact - Critical Damage for Basic Attacks -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80648" /> <!-- Artifact - P. Skill Critical Damage -->
+		<ingredient id="80647" count="1" /> <!-- Artifact - Critical Damage for Basic Attacks (Attack) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80648" count="1" /> <!-- Artifact - P. Skill Critical Damage (Attack) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80647" /> <!-- Artifact - Critical Damage for Basic Attacks -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80649" /> <!-- Artifact - M. Skill Critical Damage -->
+		<ingredient id="80647" count="1" /> <!-- Artifact - Critical Damage for Basic Attacks (Attack) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80649" count="1" /> <!-- Artifact - M. Skill Critical Damage (Attack) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80648" /> <!-- Artifact - P. Skill Critical Damage -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80647" /> <!-- Artifact - Critical Damage for Basic Attacks -->
+		<ingredient id="80648" count="1" /> <!-- Artifact - P. Skill Critical Damage (Attack) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80647" count="1" /> <!-- Artifact - Critical Damage for Basic Attacks (Attack) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80648" /> <!-- Artifact - P. Skill Critical Damage -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80649" /> <!-- Artifact - M. Skill Critical Damage -->
+		<ingredient id="80648" count="1" /> <!-- Artifact - P. Skill Critical Damage (Attack) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80649" count="1" /> <!-- Artifact - M. Skill Critical Damage (Attack) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80649" /> <!-- Artifact - M. Skill Critical Damage -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80647" /> <!-- Artifact - Critical Damage for Basic Attacks -->
+		<ingredient id="80649" count="1" /> <!-- Artifact - M. Skill Critical Damage (Attack) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80647" count="1" /> <!-- Artifact - Critical Damage for Basic Attacks (Attack) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80649" /> <!-- Artifact - M. Skill Critical Damage -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80648" /> <!-- Artifact - P. Skill Critical Damage -->
+		<ingredient id="80649" count="1" /> <!-- Artifact - M. Skill Critical Damage (Attack) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80648" count="1" /> <!-- Artifact - P. Skill Critical Damage (Attack) -->
 	</item>
 	<item>
-		<ingredient count="1" id="81432" /> <!-- Artifact - M. Skill Power -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="81431" /> <!-- Artifact - P. Skill Power -->
+		<ingredient id="81432" count="1" /> <!-- Artifact - M. Skill Power (Attack) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="81431" count="1" /> <!-- Artifact - P. Skill Power (Attack) -->
 	</item>
 	<item>
-		<ingredient count="1" id="81431" /> <!-- Artifact - P. Skill Power -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="81432" /> <!-- Artifact - M. Skill Power -->
+		<ingredient id="83616" count="1" /> <!-- Artifact - Basic Attack Power (Attack) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="81431" count="1" /> <!-- Artifact - P. Skill Power (Attack) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48961" /> <!-- Artifact - P. Def. -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48962" /> <!-- Artifact - M. Def. -->
+		<ingredient id="81431" count="1" /> <!-- Artifact - P. Skill Power (Attack) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="81432" count="1" /> <!-- Artifact - M. Skill Power (Attack) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48962" /> <!-- Artifact - M. Def. -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48961" /> <!-- Artifact - P. Def. -->
+		<ingredient id="83616" count="1" /> <!-- Artifact - Basic Attack Power (Attack) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="81432" count="1" /> <!-- Artifact - M. Skill Power (Attack) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48963" /> <!-- Artifact - Max HP -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48964" /> <!-- Artifact - Max MP -->
+		<ingredient id="81431" count="1" /> <!-- Artifact - P. Skill Power (Attack) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="83616" count="1" /> <!-- Artifact - Basic Attack Power (Attack) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48964" /> <!-- Artifact - Max MP -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48963" /> <!-- Artifact - Max HP -->
+		<ingredient id="81432" count="1" /> <!-- Artifact - M. Skill Power (Attack) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="83616" count="1" /> <!-- Artifact - Basic Attack Power (Attack) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80650" /> <!-- Artifact - Bow Resistance -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80651" /> <!-- Artifact - Dagger Resistance -->
+		<ingredient id="48961" count="1" /> <!-- Artifact - P. Def. (Defense) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="48962" count="1" /> <!-- Artifact - M. Def. (Defense) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80650" /> <!-- Artifact - Bow Resistance -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80652" /> <!-- Artifact - Sword Resistance -->
+		<ingredient id="48962" count="1" /> <!-- Artifact - M. Def. (Defense) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="48961" count="1" /> <!-- Artifact - P. Def. (Defense) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80651" /> <!-- Artifact - Dagger Resistance -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80650" /> <!-- Artifact - Bow Resistance -->
+		<ingredient id="48963" count="1" /> <!-- Artifact - Max HP (Defense) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="48964" count="1" /> <!-- Artifact - Max MP (Defense) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80651" /> <!-- Artifact - Dagger Resistance -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80652" /> <!-- Artifact - Sword Resistance -->
+		<ingredient id="48964" count="1" /> <!-- Artifact - Max MP (Defense) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="48963" count="1" /> <!-- Artifact - Max HP (Defense) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80652" /> <!-- Artifact - Sword Resistance -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80650" /> <!-- Artifact - Bow Resistance -->
+		<ingredient id="80650" count="1" /> <!-- Artifact - Bow Resistance (Defense) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80651" count="1" /> <!-- Artifact - Dagger Resistance (Defense) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80652" /> <!-- Artifact - Sword Resistance -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80651" /> <!-- Artifact - Dagger Resistance -->
+		<ingredient id="80650" count="1" /> <!-- Artifact - Bow Resistance (Defense) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80652" count="1" /> <!-- Artifact - Sword Resistance (Defense) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48969" /> <!-- Artifact - P. Atk -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48970" /> <!-- Artifact - M. Atk -->
+		<ingredient id="80651" count="1" /> <!-- Artifact - Dagger Resistance (Defense) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80650" count="1" /> <!-- Artifact - Bow Resistance (Defense) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48970" /> <!-- Artifact - M. Atk -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48969" /> <!-- Artifact - P. Atk -->
+		<ingredient id="80651" count="1" /> <!-- Artifact - Dagger Resistance (Defense) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80652" count="1" /> <!-- Artifact - Sword Resistance (Defense) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48971" /> <!-- Artifact - P. Accuracy -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48972" /> <!-- Artifact - M. Accuracy -->
+		<ingredient id="80652" count="1" /> <!-- Artifact - Sword Resistance (Defense) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80650" count="1" /> <!-- Artifact - Bow Resistance (Defense) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48972" /> <!-- Artifact - M. Accuracy -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48971" /> <!-- Artifact - P. Accuracy -->
+		<ingredient id="80652" count="1" /> <!-- Artifact - Sword Resistance (Defense) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80651" count="1" /> <!-- Artifact - Dagger Resistance (Defense) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48973" /> <!-- Artifact - Critical Rate for Basic Attacks -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48974" /> <!-- Artifact - P. Skill Critical Rate -->
+		<ingredient id="48969" count="1" /> <!-- Artifact - P. Atk. (Balance) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="48970" count="1" /> <!-- Artifact - M. Atk. (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48973" /> <!-- Artifact - Critical Rate for Basic Attacks -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48975" /> <!-- Artifact - M. Skill Critical Rate -->
+		<ingredient id="48970" count="1" /> <!-- Artifact - M. Atk. (Balance) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="48969" count="1" /> <!-- Artifact - P. Atk. (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48974" /> <!-- Artifact - P. Skill Critical Rate -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48973" /> <!-- Artifact - Critical Rate for Basic Attacks -->
+		<ingredient id="48971" count="1" /> <!-- Artifact - P. Accuracy (Balance) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="48972" count="1" /> <!-- Artifact - M. Accuracy (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48974" /> <!-- Artifact - P. Skill Critical Rate -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48975" /> <!-- Artifact - M. Skill Critical Rate -->
+		<ingredient id="48972" count="1" /> <!-- Artifact - M. Accuracy (Balance) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="48971" count="1" /> <!-- Artifact - P. Accuracy (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48975" /> <!-- Artifact - M. Skill Critical Rate -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48973" /> <!-- Artifact - Critical Rate for Basic Attacks -->
+		<ingredient id="48973" count="1" /> <!-- Artifact - Critical Rate for Basic Attacks (Balance) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="48974" count="1" /> <!-- Artifact - P. Skill Critical Rate (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48975" /> <!-- Artifact - M. Skill Critical Rate -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48974" /> <!-- Artifact - P. Skill Critical Rate -->
+		<ingredient id="48973" count="1" /> <!-- Artifact - Critical Rate for Basic Attacks (Balance) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="48975" count="1" /> <!-- Artifact - M. Skill Critical Rate (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80656" /> <!-- Artifact - P. Def. -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80657" /> <!-- Artifact - M. Def. -->
+		<ingredient id="48974" count="1" /> <!-- Artifact - P. Skill Critical Rate (Balance) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="48973" count="1" /> <!-- Artifact - Critical Rate for Basic Attacks (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80657" /> <!-- Artifact - M. Def. -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80656" /> <!-- Artifact - P. Def. -->
+		<ingredient id="48974" count="1" /> <!-- Artifact - P. Skill Critical Rate (Balance) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="48975" count="1" /> <!-- Artifact - M. Skill Critical Rate (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80658" /> <!-- Artifact - Critical Damage for Basic Attacks -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80659" /> <!-- Artifact - P. Skill Critical Damage -->
+		<ingredient id="48975" count="1" /> <!-- Artifact - M. Skill Critical Rate (Balance) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="48973" count="1" /> <!-- Artifact - Critical Rate for Basic Attacks (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80658" /> <!-- Artifact - Critical Damage for Basic Attacks -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80660" /> <!-- Artifact - M. Skill Critical Damage -->
+		<ingredient id="48975" count="1" /> <!-- Artifact - M. Skill Critical Rate (Balance) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="48974" count="1" /> <!-- Artifact - P. Skill Critical Rate (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80659" /> <!-- Artifact - P. Skill Critical Damage -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80658" /> <!-- Artifact - Critical Damage for Basic Attacks -->
+		<ingredient id="80656" count="1" /> <!-- Artifact - P. Def. (Balance) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80657" count="1" /> <!-- Artifact - M. Def. (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80659" /> <!-- Artifact - P. Skill Critical Damage -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80660" /> <!-- Artifact - M. Skill Critical Damage -->
+		<ingredient id="80657" count="1" /> <!-- Artifact - M. Def. (Balance) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80656" count="1" /> <!-- Artifact - P. Def. (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80660" /> <!-- Artifact - M. Skill Critical Damage -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80658" /> <!-- Artifact - Critical Damage for Basic Attacks -->
+		<ingredient id="80658" count="1" /> <!-- Artifact - Critical Damage for Basic Attacks (Balance) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80659" count="1" /> <!-- Artifact - P. Skill Critical Damage (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80660" /> <!-- Artifact - M. Skill Critical Damage -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80659" /> <!-- Artifact - P. Skill Critical Damage -->
+		<ingredient id="80658" count="1" /> <!-- Artifact - Critical Damage for Basic Attacks (Balance) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80660" count="1" /> <!-- Artifact - M. Skill Critical Damage (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80661" /> <!-- Artifact - Atk. Spd. -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80662" /> <!-- Artifact - Casting Spd. -->
+		<ingredient id="80659" count="1" /> <!-- Artifact - P. Skill Critical Damage (Balance) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80658" count="1" /> <!-- Artifact - Critical Damage for Basic Attacks (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="80662" /> <!-- Artifact - Casting Spd. -->
-		<ingredient count="4000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="80661" /> <!-- Artifact - Atk. Spd. -->
+		<ingredient id="80659" count="1" /> <!-- Artifact - P. Skill Critical Damage (Balance) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80660" count="1" /> <!-- Artifact - M. Skill Critical Damage (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48983" /> <!-- Artifact - P. Skill Power -->
-		<ingredient count="10000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48984" /> <!-- Artifact - M. Skill Power -->
+		<ingredient id="80660" count="1" /> <!-- Artifact - M. Skill Critical Damage (Balance) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80658" count="1" /> <!-- Artifact - Critical Damage for Basic Attacks (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="82192" /> <!-- Artifact - Basic Attack Power -->
-		<ingredient count="10000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48984" /> <!-- Artifact - M. Skill Power -->
+		<ingredient id="80660" count="1" /> <!-- Artifact - M. Skill Critical Damage (Balance) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80659" count="1" /> <!-- Artifact - P. Skill Critical Damage (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48984" /> <!-- Artifact - M. Skill Power -->
-		<ingredient count="10000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48983" /> <!-- Artifact - P. Skill Power -->
+		<ingredient id="80661" count="1" /> <!-- Artifact - Atk. Spd. (Balance) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80662" count="1" /> <!-- Artifact - Casting Spd. (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="82192" /> <!-- Artifact - Basic Attack Power -->
-		<ingredient count="10000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="48983" /> <!-- Artifact - P. Skill Power -->
+		<ingredient id="80662" count="1" /> <!-- Artifact - Casting Spd. (Balance) -->
+		<ingredient id="57" count="800000000" /> <!-- Adena -->
+		<production id="80661" count="1" /> <!-- Artifact - Atk. Spd. (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48984" /> <!-- Artifact - M. Skill Power -->
-		<ingredient count="10000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="82192" /> <!-- Artifact - Basic Attack Power -->
+		<ingredient id="48983" count="1" /> <!-- Artifact - P. Skill Power (Balance) -->
+		<ingredient id="57" count="2000000000" /> <!-- Adena -->
+		<production id="48984" count="1" /> <!-- Artifact - M. Skill Power (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="48983" /> <!-- Artifact - P. Skill Power -->
-		<ingredient count="10000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="82192" /> <!-- Artifact - Basic Attack Power -->
+		<ingredient id="82192" count="1" /> <!-- Artifact - Basic Attack Power (Balance) -->
+		<ingredient id="57" count="2000000000" /> <!-- Adena -->
+		<production id="48984" count="1" /> <!-- Artifact - M. Skill Power (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="82193" /> <!-- Artifact - Damage -->
-		<ingredient count="20000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="82296" /> <!-- Artifact - Received Damage -->
+		<ingredient id="48984" count="1" /> <!-- Artifact - M. Skill Power (Balance) -->
+		<ingredient id="57" count="2000000000" /> <!-- Adena -->
+		<production id="48983" count="1" /> <!-- Artifact - P. Skill Power (Balance) -->
 	</item>
 	<item>
-		<ingredient count="1" id="82296" /> <!-- Artifact - Received Damage -->
-		<ingredient count="20000000000" id="57" /> <!-- Adena -->
-		<production count="1" id="82193" /> <!-- Artifact - Damage -->
+		<ingredient id="82192" count="1" /> <!-- Artifact - Basic Attack Power (Balance) -->
+		<ingredient id="57" count="2000000000" /> <!-- Adena -->
+		<production id="48983" count="1" /> <!-- Artifact - P. Skill Power (Balance) -->
+	</item>
+	<item>
+		<ingredient id="48984" count="1" /> <!-- Artifact - M. Skill Power (Balance) -->
+		<ingredient id="57" count="2000000000" /> <!-- Adena -->
+		<production id="82192" count="1" /> <!-- Artifact - Basic Attack Power (Balance) -->
+	</item>
+	<item>
+		<ingredient id="48983" count="1" /> <!-- Artifact - P. Skill Power (Balance) -->
+		<ingredient id="57" count="2000000000" /> <!-- Adena -->
+		<production id="82192" count="1" /> <!-- Artifact - Basic Attack Power (Balance) -->
+	</item>
+	<item>
+		<ingredient id="82193" count="1" /> <!-- Artifact - Damage (Balance) -->
+		<ingredient id="57" count="4000000000" /> <!-- Adena -->
+		<production id="82296" count="1" /> <!-- Artifact - Received Damage (Balance) -->
+	</item>
+	<item>
+		<ingredient id="82296" count="1" /> <!-- Artifact - Received Damage (Balance) -->
+		<ingredient id="57" count="4000000000" /> <!-- Adena -->
+		<production id="82193" count="1" /> <!-- Artifact - Damage (Balance) -->
 	</item>
 </list>

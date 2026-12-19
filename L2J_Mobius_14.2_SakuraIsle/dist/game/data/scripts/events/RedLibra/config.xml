@@ -2,30 +2,39 @@
 <event name="Red Libra" active="04 08 2023-06 09 2023" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/eventConfig.xsd">
 	<spawnlist>
 		<!-- Giran -->
-		<add npc="34210" x="81010" y="149003" z="-3464" heading="65404" /> <!-- Red -->
-		<add npc="34211" x="80986" y="149064" z="-3464" heading="65404" /> <!-- Green -->
-		<add npc="34212" x="80981" y="148940" z="-3464" heading="65404" /> <!-- Black -->
-		<add npc="34213" x="80941" y="149137" z="-3464" heading="65404" /> <!-- Pink -->
-		<add npc="34214" x="80940" y="148874" z="-3464" heading="65404" /> <!-- Blue -->
-		<!-- Aden -->
+		<add npc="34216" x="80853" y="149100" z="-3464" heading="44" /> <!-- Decoration -->
+		<add npc="34213" x="80962" y="149218" z="-3464" heading="65404" /> <!-- Pink -->
+		<add npc="34211" x="81006" y="149146" z="-3464" heading="65404" /> <!-- Green -->
+		<add npc="34210" x="81030" y="149084" z="-3464" heading="65404" /> <!-- Red -->
+		<add npc="34212" x="81001" y="149021" z="-3464" heading="65404" /> <!-- Black -->
+		<add npc="34214" x="80961" y="148955" z="-3464" heading="65404" /> <!-- Blue -->
+		<add npc="34215" x="80867" y="148963" z="-3464" heading="65404" /> <!-- Decoration -->
+		<add npc="34215" x="80854" y="149224" z="-3464" heading="65404" /> <!-- Decoration -->
+		<!-- Giran Temple (Dual Class) -->
+		<add npc="34804" x="85411" y="148883" z="-3480" heading="48991" /> <!-- Ribo -->
+		<add npc="32172" x="85286" y="148979" z="-3480" heading="51146" /> <!-- Saylem -->
+		<!-- Aden (Main Class) -->
 		<add npc="34584" x="146995" y="23755" z="-1984" heading="0" /> <!-- Eraton -->
 		<add npc="30844" x="147161" y="23957" z="-1984" heading="49151" /> <!-- Walderal -->
-		<!-- Decoration -->
-		<add npc="34215" x="80834" y="149143" z="-3464" heading="65404" />
-		<add npc="34215" x="80847" y="148876" z="-3464" heading="65404" />
-		<add npc="34216" x="80834" y="149017" z="-3464" heading="65404" />
-		<!-- L-grade NPCs -->
-		<add npc="34691" x="81445" y="148812" z="-3423" heading="28388" />
-		<add npc="34691" x="82122" y="149090" z="-3423" heading="12511" />
-		<add npc="34691" x="82124" y="148130" z="-3423" heading="53326" />
-		<add npc="34692" x="81725" y="149091" z="-3423" heading="20218" />
-		<add npc="34692" x="82403" y="148413" z="-3423" heading="61250" />
-		<add npc="34692" x="81444" y="148411" z="-3423" heading="37236" />
-		<add npc="34693" x="82403" y="148808" z="-3423" heading="4494" />
-		<add npc="34693" x="81725" y="148128" z="-3423" heading="45144" />
+		<!-- Stage NPCs -->
+		<add npc="34550" x="80871" y="148009" z="-3448" heading="3355" /> <!-- Blue (Bodyguard's Twin) - Giran Stage -->
+		<add npc="34550" x="148165" y="-57378" z="-2752" heading="19522" /> <!-- Blue (Bodyguard's Twin) - Goddard Stage -->
+		<add npc="34550" x="-14145" y="123144" z="-3096" heading="31871" /> <!-- Blue (Bodyguard's Twin) - Gludio Stage -->
+		<add npc="34550" x="16322" y="142848" z="-2688" heading="16109" /> <!-- Blue (Bodyguard's Twin) - Dion Stage -->
+		<add npc="34550" x="44498" y="-48368" z="-776" heading="16109" /> <!-- Blue (Bodyguard's Twin) - Rune Stage -->
+		<add npc="34550" x="81992" y="53902" z="-1472" heading="5014" /> <!-- Blue (Bodyguard's Twin) - Oren Stage -->
+		<add npc="34550" x="147427" y="27853" z="-2248" heading="19522" /> <!-- Blue (Bodyguard's Twin) - Aden Stage -->
+		<add npc="34550" x="112172" y="220415" z="-3648" heading="32367" /> <!-- Blue (Bodyguard's Twin) - Heine Stage -->
+		<add npc="34550" x="86928" y="-141340" z="-1320" heading="50812" /> <!-- Blue (Bodyguard's Twin) - Schuttgart Stage -->
+		<add npc="34550" x="-114791" y="256393" z="-1472" heading="51403" /> <!-- Blue (Bodyguard's Twin) - Talking Island Stage -->
+		<add npc="34550" x="-78812" y="249140" z="-3272" heading="58039" /> <!-- Blue (Bodyguard's Twin) - Faeron Village Stage -->
+		<add npc="34550" x="-80516" y="149531" z="-3016" heading="18042" /> <!-- Blue (Bodyguard's Twin) - Gludin Stage -->
+		<add npc="34550" x="117406" y="76666" z="-2672" heading="42620" /> <!-- Blue (Bodyguard's Twin) - Hunters Village Stage -->
+		<add npc="34550" x="208468" y="87753" z="-1006" heading="12923" /> <!-- Blue (Bodyguard's Twin) - Arcan Stage -->
 	</spawnlist>
 	<destroyItemsOnEnd>
 		<item id="17722" /> <!-- Stone of Destiny -->
+		<item id="83604" /> <!-- Stone of Destiny - Dual Class -->
 		<item id="82457" /> <!-- Extra Pass: Party Instance Zone -->
 		<item id="82915" /> <!-- Green Sproud Energy -->
 		<item id="81900" /> <!-- Scroll: 200,000 SP -->
@@ -49,6 +58,12 @@
 		<item id="81743" /> <!-- Soul Crystal Box Lv. 6 -->
 		<item id="82354" /> <!-- Soul Crystal Box Lv. 7 -->
 		<item id="82355" /> <!-- Soul Crystal Box Lv. 8 -->
+		<item id="82979" /> <!-- Soul Crystal Box Lv. 9 (Event) -->
+		<item id="82980" /> <!-- Soul Crystal Box Lv. 10 (Event) -->
+		<item id="82914" /> <!-- Dragon Weapon Pack (Lv. 3) Event -->
+		<item id="82981" /> <!-- Dragon Weapon Pack (Lv. 4) Event -->
+		<item id="83186" /> <!-- Bloodstained Akamanah Weapon Pack Event -->
+		<item id="83187" /> <!-- Bloodstained Zariche Weapon Pack Event -->
 		<item id="80462" /> <!-- +10 Agathion Charm Box -->
 		<item id="81828" /> <!-- +5 Greater Agathion Charm Box -->
 		<item id="46653" /> <!-- Elysium Shaper -->
