@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<npcs>
+		<npc>34814</npc> <!-- Event Manager Annie -->
+	</npcs>
+	<item>
+		<ingredient id="83653" count="2200" /> <!-- Lineage 2 Birthday Commemoration Coin -->
+		<production id="83654" count="1" /> <!-- Lineage 2 Birthday Medal -->
+	</item>
+	<item>
+		<ingredient id="83653" count="10000" /> <!-- Lineage 2 Birthday Commemoration Coin -->
+		<production id="81886" count="1" /> <!-- Appearance Stone: Party Costume -->
+	</item>
+	<item>
+		<ingredient id="83653" count="22" /> <!-- Lineage 2 Birthday Commemoration Coin -->
+		<production id="83655" count="1" /> <!-- Maple Cake -->
+	</item>
+	<item>
+		<ingredient id="83653" count="800" /> <!-- Lineage 2 Birthday Commemoration Coin -->
+		<production id="5887" count="1" /> <!-- Mysterious Stone -->
+	</item>
+	<item>
+		<ingredient id="83653" count="30" /> <!-- Lineage 2 Birthday Commemoration Coin -->
+		<production id="83355" count="1" /> <!-- Scroll: Enchant Amber -->
+	</item>
+	<item>
+		<ingredient id="83653" count="300" /> <!-- Lineage 2 Birthday Commemoration Coin -->
+		<production id="82392" count="1" /> <!-- Augmenting Stone: Brooch -->
+	</item>
+	<item>
+		<ingredient id="83653" count="300" /> <!-- Lineage 2 Birthday Commemoration Coin -->
+		<production id="82393" count="1" /> <!-- Augmenting Stone: Circlet -->
+	</item>
+	<item>
+		<ingredient id="83653" count="300" /> <!-- Lineage 2 Birthday Commemoration Coin -->
+		<production id="81729" count="1" /> <!-- Augmenting Stone: Accessory -->
+	</item>
+	<item>
+		<ingredient id="83653" count="300" /> <!-- Lineage 2 Birthday Commemoration Coin -->
+		<production id="81931" count="1" /> <!-- Augmenting Stone: Shirt -->
+	</item>
+	<item>
+		<ingredient id="83653" count="300" /> <!-- Lineage 2 Birthday Commemoration Coin -->
+		<production id="82186" count="1" /> <!-- Augmenting Stone: Kaliel's Bracelet -->
+	</item>
+	<item>
+		<ingredient id="83653" count="300" /> <!-- Lineage 2 Birthday Commemoration Coin -->
+		<production id="82309" count="1" /> <!-- Augmenting Stone: Superior Seed Bracelet -->
+	</item>
+	<item>
+		<ingredient id="83653" count="300" /> <!-- Lineage 2 Birthday Commemoration Coin -->
+		<production id="82398" count="1" /> <!-- Augmenting Stone: Artifact Book -->
+	</item>
+	<item>
+		<ingredient id="83653" count="300" /> <!-- Lineage 2 Birthday Commemoration Coin -->
+		<production id="82391" count="1" /> <!-- Augmenting Stone: Mask -->
+	</item>
+</list>

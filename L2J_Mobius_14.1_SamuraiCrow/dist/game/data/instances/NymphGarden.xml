@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<instance id="354" maxWorlds="200" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/instance.xsd">
+	<time duration="5" empty="1" />
+	<locations>
+		<enter type="FIXED">
+			<location x="-78063" y="182452" z="-13186" heading="16384" />
+		</enter>
+		<exit type="ORIGIN" />
+	</locations>
+	<reenter apply="ON_ENTER">
+		<reset day="MONDAY" hour="6" minute="30" />
+		<reset day="TUESDAY" hour="6" minute="30" />
+		<reset day="WEDNESDAY" hour="6" minute="30" />
+		<reset day="THURSDAY" hour="6" minute="30" />
+		<reset day="FRIDAY" hour="6" minute="30" />
+		<reset day="SATURDAY" hour="6" minute="30" />
+		<reset day="SUNDAY" hour="6" minute="30" />
+	</reenter>
+</instance>

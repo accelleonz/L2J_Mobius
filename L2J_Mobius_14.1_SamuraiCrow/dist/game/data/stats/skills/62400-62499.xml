@@ -3,10 +3,18 @@
 	<skill id="62400" toLevel="3" name="Lineage 2 Birthday">
 		<!-- We congratulate you with the birthday of Lineage 2, and wish you luck and happiness!. In 1 h., grants Lineage 2 Birthday Commemorative Coin (22 pcs.) and Maple Cake (1 pc.). Note!. The gift cannot be obtained if you are dead or have no free slots in the inventory. -->
 		<icon>icon.ev_17th_logo_2</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
 		<isMagic>4</isMagic>
 		<castRange>900</castRange>
 		<effectPoint>1</effectPoint>
+		<abnormalLevel>
+			<value level="1">1</value>
+			<value level="2">2</value>
+			<value level="3">3</value>
+		</abnormalLevel>
+		<abnormalTime>3600</abnormalTime>
 	</skill>
 	<skill id="62401" toLevel="1" name="For Presentation - Precious Jewelry">
 		<!-- Shimmer for town NPC display -->

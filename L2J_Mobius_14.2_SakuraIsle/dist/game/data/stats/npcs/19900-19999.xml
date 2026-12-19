@@ -244,8 +244,7 @@
 			<skill id="4416" level="7" /> <!-- Spirits -->
 		</skillList>
 	</npc>
-	<npc id="19910" level="125" type="Folk" name="Nymph">
-		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+	<npc id="19910" level="125" type="Folk" name="Nymph" title="Green" usingServerSideTitle="true">
 		<race>FAIRY</race>
 		<sex>FEMALE</sex>
 		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
@@ -257,7 +256,7 @@
 			<attack physical="1599215" magical="145753" critical="4" attackSpeed="253" range="40" />
 			<defence physical="753240" magical="364523" />
 		</stats>
-		<status attackable="false" />
+		<status attackable="true" talkable="false" randomWalk="false" randomAnimation="false" />
 		<collision>
 			<radius normal="11.25" />
 			<height normal="44.25" />

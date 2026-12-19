@@ -871,6 +871,11 @@
 			<stat type="randomDamage">22</stat>
 			<stat type="pAtkRange">80</stat>
 		</stats>
+		<skills>
+			<skill id="39921" level="1" /> <!-- Honey Color Splash -->
+			<skill id="39922" level="1" /> <!-- Pink Color Splash -->
+			<skill id="39923" level="1" /> <!-- Sunset-colored Fiesta -->
+		</skills>
 	</item>
 	<item id="83644" name="Witch's Brush" additionalName="Event" type="Weapon">
 		<!-- Garden Witch uses this magic tool every autumn to paint grass and leaves. <font color=EEAA22><How to use></font>. Use in the Nymph Garden instance zone where you can get after talking to Event Manager Annie. <font color=ff6666><Skills available when equipped></font>. Honey Color Splash. Pink Color Splash. Sunset-colored Fiesta -->
@@ -895,6 +900,11 @@
 			<stat type="randomDamage">22</stat>
 			<stat type="pAtkRange">80</stat>
 		</stats>
+		<skills>
+			<skill id="39921" level="1" /> <!-- Honey Color Splash -->
+			<skill id="39922" level="1" /> <!-- Pink Color Splash -->
+			<skill id="39923" level="1" /> <!-- Sunset-colored Fiesta -->
+		</skills>
 	</item>
 	<item id="83645" name="Selection Coupon: Brush" additionalName="Event" type="EtcItem">
 		<!-- Can be exchanged for Garden Witch's/ Garden Fairy's Brush (of your choice). -->
@@ -1112,6 +1122,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="is_stackable" val="true" />
+		<set name="handler" val="ItemSkills" />
 		<skills>
 			<skill id="39920" level="1" /> <!-- Sunset Maple Cake -->
 		</skills>

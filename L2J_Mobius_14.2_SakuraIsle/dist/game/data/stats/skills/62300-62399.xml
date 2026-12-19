@@ -446,6 +446,8 @@
 		<!-- Level 2: For the presentation of Level-Up according to the points (Yellow), distribution of the additional reward item. -->
 		<!-- Level 3: For the presentation of Level-Up according to the points (Red), distribution of the additional reward item. -->
 		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
 		<castRange>1500</castRange>
 	</skill>
 	<skill id="62366" toLevel="1" name="Presentation Skill - Green Tree">
@@ -471,6 +473,8 @@
 		<!-- When the time expires, a notification will appear and the Nymph will return to her <font color="FF6666">initial state</font>: the Yellow Nymph will become Green Nymph, and the Green Nymph will disappear. -->
 		<icon>icon.s_ev_22nd_timelimit</icon>
 		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
 		<isMagic>4</isMagic>
 		<hitTime>7000</hitTime>
 		<effectPoint>1</effectPoint>
@@ -478,9 +482,15 @@
 	<skill id="62372" toLevel="1" name="Lucky Star">
 		<!-- The Nymph is shrouded in mysterious light, and a shining star rises above her head. If you choose the correct color of the paint during this time, <font color="FFFB99">the number of received points is doubled</font>. -->
 		<icon>icon.s_ev_22nd_star_buff</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
 		<isMagic>4</isMagic>
 		<effectPoint>1</effectPoint>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>5</abnormalTime>
+		<abnormalType>BR_EVENT_BUF3</abnormalType>
+		<abnormalVisualEffect>S_EV_LUCKYTREE_AVE_BODY</abnormalVisualEffect>
 	</skill>
 	<skill id="62373" toLevel="1" name="Circular Movement">
 		<!-- If you fail to paint the Nymph the correct color, applies <font color="999999">Fear</font> for 2 seconds, and decreases the number of <font color="FF0000">points</font>. Cannot be removed. -->
@@ -499,18 +509,36 @@
 			<value level="2">icon.s_ev_22nd_ginkgo_buff</value>
 			<value level="3">icon.s_ev_22nd_maple_buff</value>
 		</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
 		<isMagic>4</isMagic>
 		<castRange>1500</castRange>
 		<effectPoint>1</effectPoint>
+		<abnormalLevel>
+			<value level="1">1</value>
+			<value level="2">2</value>
+			<value level="3">3</value>
+		</abnormalLevel>
+		<abnormalTime>300</abnormalTime>
+		<abnormalVisualEffect>
+			<value level="1">V_22AN_GREENTREE_AVE</value>
+			<value level="2">V_22AN_YELLOWTREE_AVE</value>
+			<value level="3">V_22AN_REDTREE_AVE</value>
+		</abnormalVisualEffect>
 	</skill>
 	<skill id="62375" toLevel="1" name="Golden Nymph's Appearance">
 		<!-- The amazing <font color="FED7A0">Golden Nymph</font> appears!. If you paint <font color="FED7A0">Golden Nymph</font> in any color, you will receive bonus points and adena. <font color="ECECEC"><Available skills></font>. Honey Color Splash. Pink Color Splash. Sunset-colored Fiesta -->
 		<icon>icon.s_ev_22nd_adena_buff</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
 		<isMagic>4</isMagic>
 		<castRange>1500</castRange>
 		<effectPoint>1</effectPoint>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>7</abnormalTime>
+		<abnormalVisualEffect>V_22AN_GOLDTREE_AVE</abnormalVisualEffect>
 	</skill>
 	<skill id="62376" toLevel="20" name="Colorful Nymphs Lv. 1">
 		<!-- Level 1: For painting Nymphs in the sunset colors, you receive <font color="ECECEC">1 to 50</font> points. Applies Colorful Nymphs Lv. 1. The effect's max level: 20. For 24 h., acquired XP/ SP +1%. <font color="ECECEC">Note!</font>. The effect is removed upon entering the Nymph Garden instance zone through the event NPC Annie. -->
@@ -555,10 +583,89 @@
 			<value level="19">icon.s_ev_22nd_maple_buff</value>
 			<value level="20">icon.s_ev_22nd_maple_buff</value>
 		</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
 		<isMagic>4</isMagic>
 		<castRange>1500</castRange>
 		<effectPoint>1</effectPoint>
+		<blockedInOlympiad>true</blockedInOlympiad>
+		<irreplaceableBuff>true</irreplaceableBuff>
+		<stayAfterDeath>true</stayAfterDeath>
+		<abnormalLevel>
+			<value level="1">1</value>
+			<value level="2">2</value>
+			<value level="3">3</value>
+			<value level="4">4</value>
+			<value level="5">5</value>
+			<value level="6">6</value>
+			<value level="7">7</value>
+			<value level="8">8</value>
+			<value level="9">9</value>
+			<value level="10">10</value>
+			<value level="11">11</value>
+			<value level="12">12</value>
+			<value level="13">13</value>
+			<value level="14">14</value>
+			<value level="15">15</value>
+			<value level="16">16</value>
+			<value level="17">17</value>
+			<value level="18">18</value>
+			<value level="19">19</value>
+			<value level="20">20</value>
+		</abnormalLevel>
+		<abnormalType>BR_EVENT_BUF4</abnormalType>
+		<abnormalTime>86400</abnormalTime>
+		<effects>
+			<effect name="ExpModify">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">20</value>
+					<value level="12">30</value>
+					<value level="13">50</value>
+					<value level="14">100</value>
+					<value level="15">105</value>
+					<value level="16">110</value>
+					<value level="17">115</value>
+					<value level="18">120</value>
+					<value level="19">150</value>
+					<value level="20">200</value>
+				</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">20</value>
+					<value level="12">30</value>
+					<value level="13">50</value>
+					<value level="14">100</value>
+					<value level="15">105</value>
+					<value level="16">110</value>
+					<value level="17">115</value>
+					<value level="18">120</value>
+					<value level="19">150</value>
+					<value level="20">200</value>
+				</amount>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="62377" toLevel="15" name="Golden Compass' Trial Lv. 1">
 		<!-- Level 1: P./ M. Atk. -10% -->
