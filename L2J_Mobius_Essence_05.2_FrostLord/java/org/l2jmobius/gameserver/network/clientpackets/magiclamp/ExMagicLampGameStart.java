@@ -21,7 +21,6 @@
 package org.l2jmobius.gameserver.network.clientpackets.magiclamp;
 
 import java.util.HashMap;
-import java.util.List;
 import java.util.Map;
 
 import org.l2jmobius.commons.util.Rnd;
@@ -82,11 +81,18 @@ public class ExMagicLampGameStart extends ClientPacket
 			final Map<LampType, MagicLampHolder> rewards = new HashMap<>();
 			for (int x = _count; x > 0; x--)
 			{
-				final List<MagicLampDataHolder> available = MagicLampData.getInstance().getLamps().stream().filter(lamp -> (lamp.getMode() == lampMode) && chance(lamp.getChance())).toList();
-				final MagicLampDataHolder random = getRandom(available);
-				if (random != null)
+				double chance = Rnd.get(100d); // One roll for all lamps, their chances add up to 100.
+				for (MagicLampDataHolder lamp : MagicLampData.getInstance().getLamps())
 				{
-					rewards.computeIfAbsent(random.getType(), _ -> new MagicLampHolder(random)).inc();
+					if (lamp.getMode() == lampMode)
+					{
+						chance -= lamp.getChance();
+						if (chance < 0)
+						{
+							rewards.computeIfAbsent(lamp.getType(), _ -> new MagicLampHolder(lamp)).inc();
+							break;
+						}
+					}
 				}
 			}
 			
@@ -106,41 +112,6 @@ public class ExMagicLampGameStart extends ClientPacket
 			player.sendPacket(new ExMagicLampExpInfoUI(player));
 			player.sendPacket(new ExMagicLampGameResult(rewards.values()));
 		}
-	}
-	
-	/**
-	 * Determines if a random event occurs based on a given probability.<br>
-	 * It returns {@code true} if the roll succeeds or if the chance is 100 or higher.
-	 * @param chance The percentage chance for the event to occur.
-	 * @return {@code true} if the event succeeds, otherwise {@code false}.
-	 */
-	private boolean chance(double chance)
-	{
-		return (chance > 0) && ((chance >= 100) || (Rnd.get(100d) <= chance));
-	}
-	
-	/**
-	 * Selects a random element from the provided {@code List}.<br>
-	 * Returns {@code null} if the list is empty.<br>
-	 * Returns the only element if the list size is 1.
-	 * @param <E> The type of elements in the list.
-	 * @param list The {@code List} to pick an item from.
-	 * @return A random element from the list or {@code null}.
-	 */
-	private <E> E getRandom(List<E> list)
-	{
-		if (list.isEmpty())
-		{
-			return null;
-		}
-		
-		final int size = list.size();
-		if (size == 1)
-		{
-			return list.get(0);
-		}
-		
-		return list.get(Rnd.get(size));
 	}
 	
 	/**
