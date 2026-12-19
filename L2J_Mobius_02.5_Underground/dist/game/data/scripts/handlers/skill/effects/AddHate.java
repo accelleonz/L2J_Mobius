@@ -91,7 +91,7 @@ public class AddHate extends AbstractEffect
 		}
 		else if (val < 0)
 		{
-			effected.asAttackable().reduceHate(effector, (int) -val);
+			effected.asAttackable().reduceHate(effector, (int) val);
 		}
 	}
 }

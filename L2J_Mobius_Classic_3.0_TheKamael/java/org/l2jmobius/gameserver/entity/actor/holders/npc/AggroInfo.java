@@ -118,7 +118,7 @@ public class AggroInfo
 	/**
 	 * Increases the total hate value for this aggressor.<br>
 	 * This method handles both positive and negative increments.<br>
-	 * The total value is capped at {@code LIMIT}.
+	 * The total value stays between {@code 0} and {@code LIMIT}.
 	 * @param value the amount of hate to add
 	 */
 	public void addHate(long value)
@@ -135,7 +135,7 @@ public class AggroInfo
 			return;
 		}
 		
-		_hateTotal += value;
+		_hateTotal = Math.max(0, _hateTotal + value);
 	}
 	
 	/**
