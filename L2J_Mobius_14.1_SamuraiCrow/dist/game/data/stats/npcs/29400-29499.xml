@@ -2036,6 +2036,7 @@
 			<skill id="32675" level="1" /> <!-- Improved Immunity -->
 			<skill id="14804" level="10" /> <!-- Damage Reflection Resistance -->
 			<skill id="33195" level="10" /> <!-- Direct Hit Resistance -->
+			<skill id="62347" level="1" /> <!-- Arbiter's Sting -->
 		</skillList>
 	</npc>
 	<npc id="29438" level="130" type="Monster" name="Ice Answer">

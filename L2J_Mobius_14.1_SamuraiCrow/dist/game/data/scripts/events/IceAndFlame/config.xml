@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<event name="Ice and Flame" active="27 05 2026-17 06 2026" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/eventConfig.xsd">
+	<spawnlist>
+		<add npc="34645" x="-14143" y="123213" z="-3104" heading="31969" /> <!-- Gludio -->
+		<add npc="34645" x="16387" y="142846" z="-2683" heading="14387" /> <!-- Dion -->
+		<add npc="34645" x="80867" y="147954" z="-3480" heading="562" /> <!-- Giran -->
+		<add npc="34645" x="82008" y="53834" z="-1480" heading="562" /> <!-- Oren -->
+		<add npc="34645" x="147492" y="27867" z="-2272" heading="17800" /> <!-- Aden -->
+		<add npc="34645" x="112180" y="220481" z="-3656" heading="31696" /> <!-- Heine -->
+		<add npc="34645" x="148235" y="-57352" z="-2760" heading="21440" /> <!-- Goddard -->
+		<add npc="34645" x="44562" y="-48365" z="-784" heading="14387" /> <!-- Rune -->
+		<add npc="34645" x="86866" y="-141355" z="-1328" heading="53640" /> <!-- Schuttgart -->
+		<add npc="34645" x="-114856" y="256377" z="-1480" heading="49681" /> <!-- Talking Island -->
+		<add npc="34645" x="-78866" y="249096" z="-3280" heading="56317" /> <!-- Faeron Village -->
+		<add npc="34645" x="-80454" y="149535" z="-3024" heading="16320" /> <!-- Gludin -->
+		<add npc="34645" x="117357" y="76709" z="-2680" heading="40898" /> <!-- Hunters Village -->
+		<add npc="34645" x="208518" y="87777" z="-1046" heading="27585" /> <!-- Arcan -->
+	</spawnlist>
+	<destroyItemsOnEnd>
+		<item id="83630" /> <!-- Baluan Battle Contribution Certificate (Event) -->
+		<item id="83631" /> <!-- Arbiter Baluan's Core (Event) -->
+		<item id="83632" /> <!-- Arbiter's Supply Pack (Event) -->
+	</destroyItemsOnEnd>
+	<messages>
+		<add type="onEnd" text="Ice and Flame: Event end!" />
+		<add type="onEnter" text="Ice and Flame: Event ongoing!" />
+	</messages>
+</event>

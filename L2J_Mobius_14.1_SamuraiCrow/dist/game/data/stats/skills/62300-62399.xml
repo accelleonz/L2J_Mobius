@@ -328,98 +328,298 @@
 	</skill>
 	<skill id="62347" toLevel="1" name="Arbiter's Sting">
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<effectRange>2500</effectRange>
 		<isMagic>6</isMagic>
 		<castRange>2000</castRange>
 		<hitTime>500</hitTime>
 		<coolTime>200</coolTime>
 		<effectPoint>-100</effectPoint>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>20000</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="62348" toLevel="1" name="Arbiter's Wave">
 		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectScope>FAN_PB</affectScope>
+		<fanRange>0;0;900;180</fanRange>
 		<isMagic>6</isMagic>
 		<hitTime>3000</hitTime>
 		<coolTime>500</coolTime>
 		<effectPoint>-700</effectPoint>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>20000</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="62349" toLevel="1" name="Arbiter's Wave">
 		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectScope>FAN_PB</affectScope>
+		<fanRange>0;0;900;180</fanRange>
 		<isMagic>6</isMagic>
 		<hitTime>3000</hitTime>
 		<coolTime>500</coolTime>
 		<effectPoint>-700</effectPoint>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>20000</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="62350" toLevel="1" name="Time to Choose">
 		<!-- Stuns for 3 sec. if the incorrect answer is chosen. Cannot be removed. -->
 		<icon>icon.s_curse_of_shilen</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>3</abnormalTime>
+		<abnormalType>STUN</abnormalType>
+		<abnormalVisualEffect>STUN</abnormalVisualEffect>
+		<ignoreDebuffResist>true</ignoreDebuffResist>
+		<basicProperty>NONE</basicProperty>
+		<canBeDispelled>false</canBeDispelled>
 		<isMagic>6</isMagic>
 		<isDebuff>true</isDebuff>
 		<hitTime>7000</hitTime>
 		<coolTime>500</coolTime>
 		<effectPoint>-1000</effectPoint>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>20000</power>
+			</effect>
+			<effect name="BlockActions" />
+		</effects>
 	</skill>
 	<skill id="62351" toLevel="1" name="Time to Choose">
 		<!-- Stuns for 3 sec. if the incorrect answer is chosen. Cannot be removed. -->
 		<icon>icon.s_curse_of_shilen</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>3</abnormalTime>
+		<abnormalType>STUN</abnormalType>
+		<abnormalVisualEffect>STUN</abnormalVisualEffect>
+		<ignoreDebuffResist>true</ignoreDebuffResist>
+		<basicProperty>NONE</basicProperty>
+		<canBeDispelled>false</canBeDispelled>
 		<isMagic>6</isMagic>
 		<isDebuff>true</isDebuff>
 		<hitTime>7000</hitTime>
 		<coolTime>500</coolTime>
 		<effectPoint>-1000</effectPoint>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>20000</power>
+			</effect>
+			<effect name="BlockActions" />
+		</effects>
 	</skill>
 	<skill id="62352" toLevel="1" name="Arbiter's Fire Zone">
 		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>-1</abnormalTime>
+		<abnormalVisualEffect>H_R_BALLUAN_FIRE_AREA1_AVE</abnormalVisualEffect>
 	</skill>
 	<skill id="62353" toLevel="1" name="Arbiter's Ice Zone">
 		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>-1</abnormalTime>
+		<abnormalVisualEffect>H_B_BALLUAN_ICE_AREA_AVE</abnormalVisualEffect>
 	</skill>
 	<skill id="62354" toLevel="1" name="Fire Answer">
 		<!-- Immunity to the Baluan's Fire Question effects. -->
 		<icon>icon.s_ev_fire_false</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>5</abnormalTime>
+		<basicProperty>NONE</basicProperty>
+		<canBeDispelled>false</canBeDispelled>
+		<irreplaceableBuff>true</irreplaceableBuff>
+		<isTriggeredSkill>true</isTriggeredSkill>
 		<isMagic>4</isMagic>
 		<effectPoint>1</effectPoint>
 	</skill>
 	<skill id="62355" toLevel="1" name="Ice Answer">
 		<!-- Immunity to the Baluan's Ice Question effects. -->
 		<icon>icon.s_ev_ice_true</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>5</abnormalTime>
+		<basicProperty>NONE</basicProperty>
+		<canBeDispelled>false</canBeDispelled>
+		<irreplaceableBuff>true</irreplaceableBuff>
+		<isTriggeredSkill>true</isTriggeredSkill>
 		<isMagic>4</isMagic>
 		<effectPoint>1</effectPoint>
 	</skill>
 	<skill id="62356" toLevel="1" name="Arbiter Baluan">
 		<!-- Baluan returns for a while to help his creations. <Bonus stats>. Received damage limit: 222,222. When using dual swords/ dual daggers/ dual blunt weapons/ fist weapons, received damage from basic attacks limit: 111,111. <Spawn requirements>. During the event, appears on the Baluan Battleground once an hour for 20 min. <Quest reward requirements>. Total damage dealt has to be at least 0.5% of the boss' Max HP. -->
 		<icon>icon.skillraid</icon>
-		<operateType>A2</operateType>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="GetDamageLimit">
+				<amount>222222</amount>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="62357" toLevel="1" name="Arbiter's Invincibility">
 		<!-- Makes you invincible while choosing the answer. -->
 		<icon>icon.skill32522</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>18</abnormalTime>
+		<basicProperty>NONE</basicProperty>
+		<canBeDispelled>false</canBeDispelled>
+		<irreplaceableBuff>true</irreplaceableBuff>
 		<castRange>1500</castRange>
 		<coolTime>500</coolTime>
+		<effects>
+			<effect name="DamageBlock">
+				<type>BLOCK_HP</type>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="62358" toLevel="1" name="Arbiter's Invincibility">
 		<!-- Makes you invincible while choosing the answer. -->
 		<icon>icon.skill32522</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>18</abnormalTime>
+		<basicProperty>NONE</basicProperty>
+		<canBeDispelled>false</canBeDispelled>
+		<irreplaceableBuff>true</irreplaceableBuff>
 		<castRange>1500</castRange>
 		<coolTime>500</coolTime>
+		<effects>
+			<effect name="DamageBlock">
+				<type>BLOCK_HP</type>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="62359" toLevel="1" name="Arbiter's Invincibility">
 		<!-- Makes you invincible while choosing the answer. -->
 		<icon>icon.skill32522</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>18</abnormalTime>
+		<basicProperty>NONE</basicProperty>
+		<canBeDispelled>false</canBeDispelled>
+		<irreplaceableBuff>true</irreplaceableBuff>
 		<castRange>1500</castRange>
 		<coolTime>500</coolTime>
+		<effects>
+			<effect name="DamageBlock">
+				<type>BLOCK_HP</type>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="62360" toLevel="1" name="Baluan's Advent">
 		<!-- The coming of Baluan is accompanied by a discharge of unknown energy. All Critical Rate +5%, damage +10%, acquired XP/ SP +15%, received damage -10%. -->
 		<icon>icon.ev_fire_ice_crystal</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>-1</abnormalTime>
+		<basicProperty>NONE</basicProperty>
+		<canBeDispelled>false</canBeDispelled>
+		<irreplaceableBuff>true</irreplaceableBuff>
+		<blockedInOlympiad>true</blockedInOlympiad>
+		<stayAfterDeath>true</stayAfterDeath>
 		<isMagic>3</isMagic> <!-- Dance Skill -->
 		<effectPoint>1</effectPoint>
+		<effects>
+			<effect name="CriticalRate">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalRate">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalRate">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDefenceBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDefenceBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDefenceBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvpPhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvpPhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvpMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvpPhysicalAttackDefenceBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvpPhysicalSkillDefenceBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvpMagicalSkillDefenceBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>15</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>15</amount>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="62361" toLevel="1" name="Sweet Tasty Lollipops">
 		<!-- It is time to gorge on sweet candy!. With a small chance, grants Sweet Accessory Pack when killing monsters in the following hunting zones:. Solo hunting zones up to Lv. 120 (Silent Valley, Desert Quarry, Beleth's Magic Circle);. Party hunting zones up to Lv. 116;. Session zones up to Lv. 110 (Fioren's Crystal Prison, Jamoa's Camp, Pantheon's Museum, Ravaged Innadril, Time Rift, Spirit Forest). With a higher chance, grants Sweet Accessory Pack when killing monsters in the following hunting zones:. Solo hunting zones Lv. 120+;. Party hunting zones Lv. 116+;. Session zones Lv. 115+ (Fioren's Crystal Prison, Jamoa's Camp, Pantheon's Museum, Ravaged Innadril, Time Rift, Spirit Forest);. Invasion zones;. Conquest;. Tower of Insolence.. During the event killing monsters triggers a special visual effect. -->
