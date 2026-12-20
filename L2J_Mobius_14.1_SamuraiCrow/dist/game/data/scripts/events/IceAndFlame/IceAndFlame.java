@@ -307,7 +307,11 @@ public class IceAndFlame extends LongTimeEvent
 			}
 			case "teleport":
 			{
-				player.teleToLocation(BALUAN_LOC, true);
+				if (!player.isAlikeDead() && !player.isCombatFlagEquipped())
+				{
+					player.teleToLocation(BALUAN_LOC, true);
+				}
+				
 				return null;
 			}
 			case "reward":
