@@ -112,7 +112,7 @@ public class HpCpHeal extends AbstractEffect
 		final boolean bss = skill.isMagic() && effector.isChargedShot(ShotType.BLESSED_SPIRITSHOTS);
 		final double shotsBonus = effector.getStat().getValue(Stat.SHOTS_BONUS);
 		
-		if (((sps || bss) && (effector.isPlayer() && effector.asPlayer().isMageClass())) || effector.isSummon())
+		if ((sps || bss) && ((effector.isPlayer() && effector.asPlayer().isMageClass()) || effector.isSummon()))
 		{
 			staticShotBonus = skill.getMpConsume(); // static bonus for spiritshots
 			mAtkMul = bss ? 4 * shotsBonus : 2 * shotsBonus;
