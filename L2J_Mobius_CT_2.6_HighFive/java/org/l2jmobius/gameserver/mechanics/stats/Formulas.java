@@ -1308,7 +1308,7 @@ public class Formulas
 		}
 		
 		final int degreeside = (int) target.getStat().getValue(Stat.SHIELD_DEFENCE_ANGLE, 0) + 120;
-		if ((degreeside < 360) && (Math.abs(target.calculateDirectionTo(attacker) - LocationUtil.convertHeadingToDegree(target.getHeading())) > (degreeside / 2)))
+		if ((degreeside < 360) && (Math.abs(Math.IEEEremainder(target.calculateDirectionTo(attacker) - LocationUtil.convertHeadingToDegree(target.getHeading()), 360.0)) > (degreeside / 2)))
 		{
 			return 0;
 		}
