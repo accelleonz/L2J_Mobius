@@ -398,7 +398,7 @@ public class Formulas
 	 */
 	public static double calcCriticalHeightBonus(ILocational from, ILocational target)
 	{
-		return ((((Math.clamp(from.getZ() - target.getZ(), -25, 25) * 4) / 5) + 10) / 100) + 1;
+		return ((((Math.clamp(from.getZ() - target.getZ(), -25, 25) * 4.0) / 5) + 10) / 100) + 1;
 	}
 	
 	/**
