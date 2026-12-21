@@ -4691,11 +4691,10 @@
 		<!-- Transfers the Aggression of nearby enemies to a selected party members only. Requires a crossbow. -->
 		<operateType>A1</operateType>
 		<targetType>TARGET</targetType>
-		<affectObject>NOT_FRIEND</affectObject>
+		<affectObject>FRIEND</affectObject>
 		<affectRange>300</affectRange>
-		<affectScope>POINT_BLANK</affectScope>
+		<affectScope>SINGLE</affectScope>
 		<castRange>40</castRange>
-		<effectPoint>-1</effectPoint>
 		<effectRange>200</effectRange>
 		<hitTime>2500</hitTime>
 		<magicCriticalRate>5</magicCriticalRate>

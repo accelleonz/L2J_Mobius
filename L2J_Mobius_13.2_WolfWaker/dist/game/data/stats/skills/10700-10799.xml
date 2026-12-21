@@ -8546,9 +8546,9 @@
 		<icon>icon.skill10778</icon>
 		<operateType>A1</operateType>
 		<targetType>TARGET</targetType>
-		<affectObject>NOT_FRIEND</affectObject>
+		<affectObject>FRIEND</affectObject>
 		<affectRange>1000</affectRange>
-		<affectScope>POINT_BLANK</affectScope>
+		<affectScope>SINGLE</affectScope>
 		<castRange>800</castRange>
 		<coolTime>500</coolTime>
 		<effectRange>1400</effectRange>
