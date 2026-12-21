@@ -136,17 +136,9 @@ abstract class AbstractConditionalHpEffect extends AbstractStatEffect
 			return;
 		}
 		
-		if (canPump(null, creature, null))
+		final boolean active = canPump(null, creature, null);
+		if (update.getAndSet(active) != active)
 		{
-			if (update.get())
-			{
-				update.set(false);
-				ThreadPool.execute(() -> creature.getStat().recalculateStats(true));
-			}
-		}
-		else if (!update.get())
-		{
-			update.set(true);
 			ThreadPool.execute(() -> creature.getStat().recalculateStats(true));
 		}
 	}
