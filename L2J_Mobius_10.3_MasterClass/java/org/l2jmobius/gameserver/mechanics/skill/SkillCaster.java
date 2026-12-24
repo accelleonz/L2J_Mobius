@@ -688,8 +688,8 @@ public class SkillCaster implements Runnable
 		// Launch the magic skill in order to calculate its effects.
 		try
 		{
-			// Disabled characters should not be able to finish negative effect skills.
-			if (skill.hasNegativeEffect() && caster.isDisabled())
+			// Dead, muted or blocked characters should not be able to finish negative effect skills.
+			if (skill.hasNegativeEffect() && (caster.isAlikeDead() || caster.isPhysicalAttackMuted() || caster.hasBlockActions()))
 			{
 				return;
 			}
